@@ -16,7 +16,6 @@ date,player,companyName,companyCode
 2026-10-09,AGM-114,"AG Micro Systems",AGMS
 2026-10-18,,Agron2026,AGR
 2026-10-09,Valgard,"Adorian Galactic Trade",AGT
-2026-11-15,usr_akb,AKB-nemesis,AKB
 2026-10-09,,"Alician LLC",ALCE
 2026-10-18,,"Temu Fabrik",ALIB
 2026-10-09,GreenMoosen,"Alleris Corporation",ALRS
@@ -53,12 +52,12 @@ date,player,companyName,companyCode
 2026-10-09,mart9inn,"Bojangles Special Forces",BSF
 2026-10-09,MrHamburger,BlackSpade,BSPD
 2026-10-09,Wildgardener,Buildtech,BTEC
-2026-10-09,HelldogBE,Burep,BUR8
 2026-10-09,,burgernuts,BURG
 2026-10-09,skenix,CarbCom,CACM
 2026-10-09,CoffeeCupMassacre,"Caffeinated Systems",CAFS
 2026-11-15,Samver,Charcorix,CAOX
 2026-10-09,DragonCal2000,CalvinCompany,CBM
+2026-11-29,,"CE Cooperations",CEC1
 2026-10-09,Chibuike-Kelechi,"Chibuike Farming Corporation",CFCO
 2026-10-09,CrimsonCoder,"Crimson Food Production",CF
 2026-10-09,Surecast,CHOCOLATY,CHCO
@@ -117,6 +116,7 @@ date,player,companyName,companyCode
 2026-10-09,guro.,Liang,GURO
 2026-10-09,Biggus-Dickus,Halium,HAM
 2026-10-09,Candor,"HECC Interstellar",HEC
+2026-11-29,,heliuhun,HLH
 2026-10-09,Nhhvhy,Hooli,HLI
 2026-10-09,Hermanek,"HM Co.",HMC
 2026-10-09,Kaler,"House of Kal",HOK
@@ -193,7 +193,6 @@ date,player,companyName,companyCode
 2026-10-09,Nekkar,Nekkar,NKK
 2026-10-09,MightyNightmare,NoaRO,NOA
 2026-10-09,Duncanel,"Nova Group",NOVA
-2026-10-09,Egamadeus,"Nekarus Research Corporation",NRC
 2026-10-09,Rarikiri,NovaGas,NVGS
 2026-10-09,Neptum,NeptumWT,NWT
 2026-10-09,Atlas_Merchant,"Nexus Nutrients",NXSU
@@ -279,6 +278,7 @@ date,player,companyName,companyCode
 2026-11-15,,"Versomodel Inc",VMD
 2026-10-09,Cleaver,"Vector M Industries",VMI
 2026-10-09,Kabaszma,"Wurst CO",WCO
+2026-11-29,,qwertyasdf,WDS
 2026-11-01,,wersimmon,WERS
 2026-10-09,ihelp,wehelp,WH1
 2026-10-09,Kioshi,WhimsyInterstellar,WHY

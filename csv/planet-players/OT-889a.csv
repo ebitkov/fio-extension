@@ -5,10 +5,10 @@ date,player,companyName,companyCode
 2026-10-09,2theshadow,"Twotheshadow's Metal",2SM
 2026-10-09,,"Hirasaka Heavy Holdings",3H3X
 2026-10-11,,"Forty Thieves",40T
+2026-11-29,,LuoDeDao,9QW
 2026-10-09,alament,"Helix Enterprises",A685
 2026-10-09,Aestye,"Aestye Industries",AES
 2026-10-09,,"argus limited",AGSU
-2026-10-09,Airymoon,Airymoon,AIRY
 2026-10-09,Expyrial,"Artifice Stellum",ARST
 2026-10-09,babipoki,"Babipoki Industries",BABI
 2026-10-09,SLKLS,"Bergbaugesellschaft Alpha",BBGA
@@ -63,6 +63,7 @@ date,player,companyName,companyCode
 2026-10-09,clanogrady,"Gradaigh Family Metals",GRFM
 2026-10-09,Producer,GalaxyTradeMaster,GTM
 2026-10-09,Habitant,Habitants,HABI
+2026-11-29,,"Hydra Crystal Co Ltd",HCCN
 2026-10-09,Hevlikn,"Hevlikn Industries",HEVI
 2026-11-01,,"Hexadecane Hucksters",HEX
 2026-10-09,Ramielhl,"Hammond Robotics",HMRB
@@ -104,11 +105,11 @@ date,player,companyName,companyCode
 2026-10-09,Age-Kahn,"North Star Group",NSG
 2026-10-09,Kazuma_Muyo,"NIGHTWOLF EXPORTS",NWE
 2026-10-09,Denis16_08_rus,От-Че,OCHE
+2026-11-29,,Ohoders,OHO
 2026-10-09,SquishyScot,"Squishy Materials",ORE
 2026-10-09,Orbis,Orbis,ORS
 2026-10-09,aleksmolot,"Pokemon Company",POKE
 2026-10-25,Harrison17,POLAR,POLR
-2026-11-23,prp1,PRP-1,PRP1
 2026-10-09,Pvf,PvFlo,PVF
 2026-10-09,Olit44,"Quebec Food",QCF
 2026-10-09,Absolutno,Quark,QRK
@@ -134,7 +135,6 @@ date,player,companyName,companyCode
 2026-10-09,550A-SY-Nth,守夜4th,SY4
 2026-10-09,xalf,"Space Industries",TBF
 2026-11-15,Griggalot,"The Commonwealth Corporation",TCCB
-2026-10-09,floor,"Greenwich TeaHouse",TH
 2026-10-09,anamnesi_a,"Transgalactic Innovation Div",TID
 2026-10-09,Rubicate,"Thinking Machines",TM
 2026-11-23,,"Tortelloni Gigantoni",TORT
@@ -158,7 +158,6 @@ date,player,companyName,companyCode
 2026-10-09,CptWaffles,Waffles.inc,WINC
 2026-10-09,Woodpecker990,"Woody GmbH",WOOD
 2026-10-09,nuclearbowel,"Warp Industries",WPI
-2026-10-09,,"The Underworld",WRLD
 2026-10-09,,XiaKeXing,XIA
 2026-10-09,Zenton8787,"Yoshi Corp",YOS
 2026-10-09,Vicicye,屿汐智能制造,YXP

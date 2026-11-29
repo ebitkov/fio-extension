@@ -78,7 +78,6 @@ date,player,companyName,companyCode
 2026-10-09,Ingeniero_Caotico,ERICORP,ECRP
 2026-10-09,Adiklafa,Endurance,ED24
 2026-10-09,Elaria,"Eden Inc",EDEN
-2026-10-09,XSP.Magnum,"EXPLORE FUTURE",EFH
 2026-10-09,Barad,EagleIs,EIC
 2026-10-09,eminence32,"Eminence Heavy Industries",EM32
 2026-10-09,HikoriHawky,"Eunha Industries",ENHA
@@ -109,6 +108,7 @@ date,player,companyName,companyCode
 2026-10-09,,fuelos,FU3L
 2026-10-09,skyrite,fuelprod,FUP
 2026-10-09,Yoreel,"FUREX Ltd",FURX
+2026-11-29,,"FX Fuel Solutions",FXFS
 2026-10-09,Gravy,"The Gravy Company",GC
 2026-10-09,Gengris,"Gengris Gongerprises",GENG
 2026-10-09,glasscannon,Glass,GLAS
@@ -152,7 +152,6 @@ date,player,companyName,companyCode
 2026-10-09,JetStarUK,"JetStar Industrial",JSI
 2026-10-09,Whovian64,Kaindustries,KAND
 2026-10-09,Crokok,"Kobold Incorporated",KBLD
-2026-10-09,Koffie,KFG-LTD,KFG
 2026-10-09,Rames1126,"Katoa Fabrication Limited",KFL
 2026-10-09,Campian,Kilokismegistus,KILO
 2026-10-09,Xk37,"Kodiak Industries",KI
@@ -167,6 +166,7 @@ date,player,companyName,companyCode
 2026-10-09,Kschmitz2,Kronos,KRO
 2026-10-09,tackle,"KSS Robotics",KSS
 2026-10-09,LordWeedX,"Katoa Clan",KTC
+2026-11-29,Sgrumblino,"Katoa Logistics",KTL
 2026-11-01,Kukimokus,"Kukimokus Industries",KUK
 2026-10-09,Araati,"Kvantum Industries",KVIN
 2026-10-09,Kazual,"Kaz Industries",KZ
@@ -187,8 +187,8 @@ date,player,companyName,companyCode
 2026-10-25,,MeowCorp,MAW
 2026-10-18,jrosellr,Marea,MA
 2026-10-09,MrRedLogan,"Monetary Diversification Fund",MDF
-2026-10-09,TiAmo,contemporary,MEIY
 2026-10-09,MartianEngineer,"Martian Engineering Co.",ME
+2026-11-29,,"mh CORPS",MHC1
 2026-10-09,Zathraz,MindHiveOrg,MHO
 2026-10-09,,mifangroup,MIFA
 2026-10-09,,Crusaders,MIGZ
@@ -197,6 +197,7 @@ date,player,companyName,companyCode
 2026-11-08,WilliamMadM00se,"MadMoose Gas Supply",MMGS
 2026-10-09,lowstrife,"Lumber Liquidators",MM
 2026-10-09,Mingrody,Mingrody's,MNGY
+2026-11-29,,奇异吸引子,MSC9
 2026-10-09,,SwatBros,MSWT
 2026-10-25,,Metallic,MTL
 2026-10-09,SearchingLearner,"Maverick Industries",MVKI
@@ -223,6 +224,7 @@ date,player,companyName,companyCode
 2026-10-09,nomadhunter,Oortio,ORT
 2026-10-09,nano_xXx,"Overpriced OWLS StufCO",OWL
 2026-11-01,,"UwU army",OWO
+2026-11-29,,PAISIOS,PAI
 2026-10-09,CptColeslaw,"Androidica Intergalactic",PC7
 2026-10-18,,protocol_company,PCCN
 2026-10-09,Akare,"Phat Lewtz",PHAT
@@ -244,10 +246,10 @@ date,player,companyName,companyCode
 2026-10-11,LVZQ,资源开发管理局,RDA
 2026-10-09,Erendrake,Redwind,RED
 2026-10-09,Rescyy,Rescyy,RESC
-2026-10-09,Snaevarr,"Rose Capital",ROCA
 2026-10-09,SilentReaper,"The Reaper Initiative",RPI
 2026-10-09,Ze_Caesar,"Red Star Corporation",RSCO
 2026-10-18,Rawen,"Rawen CO",RWNC
+2026-11-29,,SADAA,SADA
 2026-10-09,,"Summit Aeronautic",SAEO
 2026-10-09,Carcissia,"Sardonis Enterprises",SARD
 2026-11-23,,SUARA,SAR
@@ -268,6 +270,7 @@ date,player,companyName,companyCode
 2026-10-09,missingquasar,"Sindrian Refining LLC",SINR
 2026-10-09,Makspace,"Srpska Kosmička Agencija",SKA
 2026-10-09,Vash5222,Iskra,SKRA
+2026-11-29,,SKT1T1,SKT
 2026-10-25,Slalop,SLALOP,SLA
 2026-10-09,CaptainLama,"Space Lama Corporation",SLC
 2026-10-09,MapReduce,"Soletta Engineering",SLE
@@ -286,7 +289,6 @@ date,player,companyName,companyCode
 2026-10-09,Nicster,"Stonemere Inc",STMI
 2026-10-09,Frost_33201,"Spectacular Useful Stuff Ithin",SUSI
 2026-10-09,Klapaucius,Svervegia,SVER
-2026-10-09,SkyPlay,Skynets,SYW
 2026-10-09,wickskiracer,Shadow,S
 2026-10-09,Testerman55778,Testerco,T556
 2026-10-09,Taiyi,"Taiyi Bureau",TA
@@ -302,7 +304,6 @@ date,player,companyName,companyCode
 2026-11-15,,"TriStellar Enterprises",TSE
 2026-10-09,staticsceptre,Staticorp,TSFG
 2026-10-09,,tttty,TTTT
-2026-10-09,,滝川天王寺屋,TTY
 2026-10-09,capi3101,"Turdmaker Industries",TURD
 2026-10-09,Uhmwut,"UHM Agriculture",UHM
 2026-10-09,NorseFTX,"Under Night In Baguette",UNIB
@@ -323,7 +324,7 @@ date,player,companyName,companyCode
 2026-10-09,Rwinner16,"Willow Enterprises",W
 2026-10-09,gjrns1008,junjun,XJU
 2026-10-09,McCowen,"Xenos Logistics",XL
-2026-10-09,terrafloof,XPROPULSION,XPRO
+2026-11-29,,t6uyk,YKG
 2026-10-09,ZenWhisper,"Zen Interstellar Propellant",ZIPP
 2026-10-09,Killer656520,"Zenith Industries",ZI
 2026-11-01,,"Znydersens Industries",ZNYD

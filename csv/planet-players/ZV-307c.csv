@@ -34,6 +34,7 @@ date,player,companyName,companyCode
 2026-10-09,Echolon,"Averon LLC",AVRN
 2026-10-09,australis,Astrodynamics,A
 2026-10-09,evayoo,"Burger Bus",BAD
+2026-11-29,doctor_whos,"Banshee llc",BA
 2026-10-09,Pxlfox,"Bitkov Industries",BIT
 2026-10-09,Jaffa,Weyland,BL7
 2026-10-09,xepiov,Blake,BLK
@@ -70,6 +71,7 @@ date,player,companyName,companyCode
 2026-10-09,CdGuri22,"Femboy Farms N Furnace",FMBY
 2026-10-09,akjyd,丰斯科技集团,FONS
 2026-10-09,ManhimOne,Fortium,FO
+2026-11-29,,"Ferrobyte Technologies",FRBY
 2026-10-09,Fleetwood,"Fleetwood Industries",FW23
 2026-10-09,Ilgufo,GufoCorp,GC0
 2026-10-09,Cirtrax,"Galactic Forge",GCFG
@@ -78,7 +80,6 @@ date,player,companyName,companyCode
 2026-10-09,Sven_Grey,GreyCorp,GREC
 2026-10-25,,"Great Northern Cooperative",GRNC
 2026-10-09,GildedRose,"The Gilded Rose",GR
-2026-10-09,Ducking1208,"Green Solutions",GSOL
 2026-10-09,guro.,Liang,GURO
 2026-10-09,alvteagiar,贵物寰宇联合,GWG
 2026-10-09,Barabbas,"Haberdashery Inc",HABE
@@ -91,7 +92,6 @@ date,player,companyName,companyCode
 2026-10-09,Rhymelite,"Hayashida Fray Holding",HFH
 2026-10-09,SanityCat,"High Frontier Enterprises",HF
 2026-10-25,Quicksolv,"Sun Industries",HG
-2026-10-09,Rune_Cailliau124,"HepHaestus Metals",HHM
 2026-10-09,MrGoAt,边缘寰亚集团,HKSD
 2026-10-09,Fremen45,"Heimdall Industries",HL
 2026-10-09,PrinceNitro,PrinceNitro,HM3
@@ -126,7 +126,6 @@ date,player,companyName,companyCode
 2026-10-09,Stack-boy,LittlePlanet,LBP
 2026-10-09,HanAti,"Lego Inc",LEGO
 2026-10-09,LiliDragon,"Lunar Eclipse",LE
-2026-10-09,LordMcMoney,"Lord Freight Industries",LFI
 2026-10-25,KAMISAMA223,联合果品INS,LHGP
 2026-10-09,Poddsch,"Liquid Gold",LIGO
 2026-10-09,klsk,南山源粒粒,LILI
@@ -161,12 +160,15 @@ date,player,companyName,companyCode
 2026-10-09,Nirces,"NIRCo 2",NIRC
 2026-10-09,Nekkar,Nekkar,NKK
 2026-10-09,andy_Foxtrot,"New Martian Manufacturing Corp",NMMC
+2026-11-29,BlueSpheal,"Nova Terra Foods",NTF
 2026-10-09,Okawari,OCORP,OCC
 2026-10-09,Ohm_is_futile,"Ohm Industries",OHM
 2026-10-09,,"Ooga Booga Capital Management Hephaestus",OOGH
 2026-10-09,nano_xXx,"Overpriced OWLS StufCO",OWL
+2026-11-29,Paper-Accept,Paper,PAA
 2026-10-09,jcheung9941,"Poor Decisions Co",PDC
 2026-10-09,bumm3rr,"Poorly Designed Products",PDP
+2026-11-29,CEOAlice,PepsiCo,PEP
 2026-10-09,RichardP,"Societatem Aedificans",PHSC
 2026-10-09,PHANTOMSPACE,PHANTOM,PH
 2026-10-09,plantay,PLANTEX,PLNX
@@ -237,6 +239,7 @@ date,player,companyName,companyCode
 2026-10-09,WSB.Corp,WSBFarming,WSBF
 2026-11-15,Rynx,"Weird Strategies Inc",WSI
 2026-10-09,Galadene,Galadene,WSW
+2026-11-29,WZS,"Warp Zenith Starworks",WZS
 2026-10-09,Rwinner16,"Willow Enterprises",W
 2026-10-09,xwin99,XenoMetal5,XM5
 2026-10-09,Silentus,Xenocorp,XNO
@@ -250,3 +253,4 @@ date,player,companyName,companyCode
 2026-10-09,Killer656520,"Zenith Industries",ZI
 2026-10-09,cyrilk,"Zeiss Cooperative",ZSC
 2026-10-09,uberscuber,"Zsarmikem Propellants",ZSME
+2026-11-29,Mizuki_OwO,瑞希株式会社,Z

@@ -26,11 +26,13 @@ date,player,companyName,companyCode
 2026-10-11,Bickel,Beitel,BET
 2026-10-09,BlueManul,"Kitten Space Invaders",BM
 2026-10-09,GuyKid88,Bogside,BOG
+2026-11-29,Chrislon,"Big Rock Rock",BRR
 2026-10-09,,bulba,BULB
 2026-10-09,Platoon90,ByteME,BYTE
 2026-10-09,Lometir,可爱洛米集团,C7
 2026-10-09,xflqr_,"Carbon enterprise",CAR
 2026-10-09,gnieboer,"Carbon Conglomerate",CBCG
+2026-11-29,mmirgkaz,carbonote,CBNE
 2026-10-09,LamPC,"花猫集团 Colorful Cat Co.",CC
 2026-10-09,Pas.deChat,"Cronus Enterprises",CE
 2026-10-09,Corriild,"Corriild Farming AG",CFA
@@ -86,7 +88,6 @@ date,player,companyName,companyCode
 2026-10-09,Feddtoni,"Infinty Control",ICT
 2026-10-09,TartarusMkII,"Imperian Logistics",IMP
 2026-11-01,MaxwellPerson,Jobaria,JBR
-2026-10-09,yosakurahk,jiangchaohongyue,JCHY
 2026-10-09,CoronaX,大鸟转转矿业公司,JJZZ
 2026-10-09,MLION,"Valhalla's Table",JJ
 2026-10-09,Kahdarin,KAHDARIN,KAH
@@ -116,7 +117,6 @@ date,player,companyName,companyCode
 2026-10-09,Mrgl,"Mrgl Corp",MRGL
 2026-10-09,MoonSugarTravels,"Moon Sugar Metal Works",MSMW
 2026-10-09,NeonEagle,"Metal Eagle",MTE
-2026-10-09,BOBONG,MetalMetalMetal,MTMT
 2026-10-09,__Nabla,"Nabla Interstellar Metallurgy",NAIM
 2026-10-09,UserRqrd,"Nash Inc",NASH
 2026-10-09,Lofaro,Niblisco,NBLS
@@ -143,6 +143,7 @@ date,player,companyName,companyCode
 2026-10-09,Slashing,"Prospero Smelting Co",PSCO
 2026-10-09,ml22,哈吉米集团,QDL
 2026-10-09,Absolutno,Quark,QRK
+2026-11-29,RestOwner,RestAurantCn,RACN
 2026-10-11,RANDom1,"RAND Corporation",RAND
 2026-10-09,Opyung,"Red Front Collective",REDF
 2026-10-09,Relm,AgriRelm,RELM
@@ -170,7 +171,6 @@ date,player,companyName,companyCode
 2026-10-09,HanCholo,BurningPlants,SMOK
 2026-10-09,Matta,"Space Frontier Seller",SPFS
 2026-10-09,SystemicRisk,"Systemic Risk Management",SRM
-2026-10-09,NiMar,Strepsil,SRSL
 2026-11-23,StarSky77,森森的农场,SSNC
 2026-10-09,SpaceFarerMarc,"The Stephens Corporation",STCP
 2026-10-09,Kindly_Enclying_Trading,Stede,STED
@@ -197,7 +197,6 @@ date,player,companyName,companyCode
 2026-10-09,KStam,Vitae,VTA
 2026-10-09,ananbjt,wanan,WAN
 2026-10-09,Edwin_Perocier_Jr,"Windsor and Watermann Holding",WAW
-2026-10-09,,"Welf Systems",WFST
 2026-10-09,Whiplashfunk,"Whiplash Enterprises",WHIP
 2026-10-09,Lumivient,Wisely,WSLY
 2026-10-09,Galadene,Galadene,WSW
