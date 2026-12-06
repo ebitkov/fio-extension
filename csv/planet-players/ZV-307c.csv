@@ -39,6 +39,7 @@ date,player,companyName,companyCode
 2026-10-09,Jaffa,Weyland,BL7
 2026-10-09,xepiov,Blake,BLK
 2026-10-09,Stonke,BlastingInc,BLST
+2026-12-06,bolgov,BolgovINC,BOLG
 2026-10-09,holyss,"BC enterpise",BRCE
 2026-10-09,CorporateJester,BRUHH,BRUH
 2026-10-09,jbuzza,"Busby Pty Ltd",BSBY
@@ -47,8 +48,10 @@ date,player,companyName,companyCode
 2026-10-09,aBillionSamplesOfFlowers,Bunker,BUNK
 2026-11-01,Grandpa_Canuck,"Canuck Industries",CAI
 2026-10-09,edwardzlf,C-Corp,CCP1
+2026-12-06,LamPC,"花猫集团 Colorful Cat Co.",CC
 2026-10-09,,"Consortium of Debt & Deposits",CDDA
 2026-10-09,ACE-TAFFY,ACE-TAFFY,CFM
+2026-12-06,ToilAndTrouble,Cauldron,CLDN
 2026-10-09,CoolAir,CoolAir,COAR
 2026-10-09,copy2,"Copy's Colonies",COPY
 2026-10-09,shakk,"Carboneum Deimos",CRBD
@@ -87,7 +90,6 @@ date,player,companyName,companyCode
 2026-11-01,Leathlord,"Halo Metals",HALO
 2026-10-09,Harpercz,HarpCorp,HAR
 2026-10-09,Roche,"Martian Medical",HEAL
-2026-10-09,Halibut_9000,"Helios ENG Lite Production",HELP
 2026-10-09,,"Antares Ascendant",HEPH
 2026-10-09,Rhymelite,"Hayashida Fray Holding",HFH
 2026-10-09,SanityCat,"High Frontier Enterprises",HF
@@ -208,6 +210,7 @@ date,player,companyName,companyCode
 2026-10-09,JimmySmithers,"Smithers Inc",SMIT
 2026-10-09,Callisto,"Santonian Industrial",SNTI
 2026-10-09,Tanda,"Silent Running",SN
+2026-12-06,Magnetized,"Speedy Habitats Inc",SPDY
 2026-10-09,Aem,"Sustained Reborn",SR
 2026-10-09,sidepipe,"Short Term Grains Ltd",STGL
 2026-11-23,golemss,"Space Tomato",STOM

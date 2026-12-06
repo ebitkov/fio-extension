@@ -1,4 +1,5 @@
 date,player,companyName,companyCode
+2026-12-06,d_211ba,"two two RED purple",22RP
 2026-10-09,Ace_Ambers,"Amber Corp",ACO
 2026-10-09,KurisuMurei,"Avalon Carbon Requisions",ACRE
 2026-10-09,DrunkenCyclop,AstraFarms,AF
@@ -11,7 +12,6 @@ date,player,companyName,companyCode
 2026-10-09,6elial,"Black Gold Inc.",BGI
 2026-10-09,MrHamburger,BlackSpade,BSPD
 2026-10-09,Wildgardener,Buildtech,BTEC
-2026-10-09,Bilfred,BillTek,BTEK
 2026-10-09,Blattlaus,Blattor,BTT
 2026-10-09,CoffeeCupMassacre,"Caffeinated Systems",CAFS
 2026-10-09,Chibuike-Kelechi,"Chibuike Farming Corporation",CFCO
@@ -76,7 +76,6 @@ date,player,companyName,companyCode
 2026-10-09,Viatoris,"The Planetwork Sovereignty",PWS
 2026-10-09,Pomme_de_Terroriste,"QUALITY PINTS",QP
 2026-10-09,Rokiyam,"Roki International Products",RIP
-2026-10-09,RaphK29,RaphKAnarchy,RKA
 2026-10-09,ZeroSilver,RestIndustrial,RSL
 2026-10-09,Carcissia,"Sardonis Enterprises",SARD
 2026-10-09,Hildron,"Smelting & Carbonisation Ring",SCR

@@ -23,7 +23,6 @@ date,player,companyName,companyCode
 2026-10-09,Stonke,BlastingInc,BLST
 2026-10-25,Michi1802,"Blue Michi",BMC
 2026-10-09,GuyKid88,Bogside,BOG
-2026-10-09,br000t5ch,"br000t5ch corporate",BR0C
 2026-11-23,belveste,borzz,BRZ
 2026-11-23,Opaist500,"Corp 500",C500
 2026-10-09,Lometir,可爱洛米集团,C7
@@ -31,6 +30,7 @@ date,player,companyName,companyCode
 2026-10-09,AnteChristo33,"Cauda Scorpionis",CAS
 2026-10-09,LamPC,"花猫集团 Colorful Cat Co.",CC
 2026-11-15,LolMol,Chunchun,CHU
+2026-12-06,chengzi,橙子也会流泪,CHZ
 2026-10-09,Cirop,"Cirop Corp",CRCP
 2026-10-25,Xbop,Строй-батя,CT6
 2026-10-09,nickkellogg93,darkdust,D3E
@@ -85,7 +85,6 @@ date,player,companyName,companyCode
 2026-10-09,Kahdarin,KAHDARIN,KAH
 2026-10-25,kalthael,kalthael,KAL
 2026-11-08,Pling0,"Kaldor Industries",KD
-2026-10-09,,KARAMI,KGM
 2026-10-09,Kimling,Kimling,KIM
 2026-10-09,Filefolders,"Knott-Stone-Davis Cooperative",KSDC
 2026-11-01,mikkun610,KITAJIMA,KTJM
@@ -93,6 +92,7 @@ date,player,companyName,companyCode
 2026-10-09,Kurios,"Kuriosity Unbounded",KUR
 2026-11-29,Kontinum,Liberty,LBY
 2026-10-09,Zruty0,"Leocrotta Mercantile",LEOM
+2026-12-06,KAMISAMA223,联合果品INS,LHGP
 2026-10-09,LordCT,"LLC Inc",LLC
 2026-10-09,LRT,LRTTTT,LRT
 2026-10-09,--SCHAITR--,"Lumerz LLP",LUME
@@ -168,7 +168,7 @@ date,player,companyName,companyCode
 2026-10-09,sidepipe,"Short Term Grains Ltd",STGL
 2026-10-09,Siegrfried,"STK Industries",STKI
 2026-10-25,JackdawCanFly,StellarLife,STLI
-2026-11-29,,Sustentação,SUA
+2026-11-29,TodaVida,Sustentação,SUA
 2026-10-09,exphexis,"Spacewell Industries",SWI
 2026-10-09,lostpheonix,"Carbon Maniac",TCM
 2026-10-09,Akyuu,三角能源科技,TET
@@ -182,11 +182,13 @@ date,player,companyName,companyCode
 2026-10-09,F1L7H,"Void Expansion Inc",VE
 2026-10-09,KStam,Vitae,VTA
 2026-10-09,ananbjt,wanan,WAN
+2026-12-06,Enoch_Warp,"Warp Coop",WARP
 2026-11-08,OptomisticWhale,"Whale Corp",WHL
 2026-10-09,KevinBravo,"Wolfpack Inc",WLF
 2026-10-09,alonzojimenaso30,"Workers Socialist FV",WSFV
 2026-10-25,Lumivient,Wisely,WSLY
 2026-10-09,x3m,"x3m Holdings",X3M
+2026-12-06,Nasst,Ext-alix,XAX
 2026-10-09,Karlton,X-corp,XCRP
 2026-10-09,Totue123,"Nero Inc",XMR
 2026-10-09,Medos,Allayas,YAS

@@ -24,7 +24,7 @@ date,player,companyName,companyCode
 2026-10-09,TherenShadowborn,"Ares Corp",ARES
 2026-11-01,23333,ArknightsEndfield,ARKS
 2026-10-09,armorlord,"Armored Supplies LLC",ARMR
-2026-10-09,ashvan,"Ash LLC",ASLL
+2026-12-06,Aesh,"Ash Works",ASH
 2026-10-09,robb83,"Another Space Manufacturer",ASM
 2026-10-09,Arios97,AriosStarOceanLab,ASOL
 2026-10-09,schnalf,aswx_company,ASWX
@@ -39,6 +39,8 @@ date,player,companyName,companyCode
 2026-10-09,avorion,avorion,AVOR
 2026-10-09,atyopsis,"Axiom Labs",AXL
 2026-10-09,yap123,寰宇工业公司,AYAP
+2026-12-06,Gear171,"AZ Technologies",AZTK
+2026-12-06,B007mid,B007mid,B00
 2026-10-11,bakkarbakkar,Bakkar,B1KR
 2026-10-09,Bryce7699,"Bunyip Agricultural Enrichment",BAE
 2026-10-09,TikiBaby,"Balls Holding Corp",BALL
@@ -59,8 +61,8 @@ date,player,companyName,companyCode
 2026-10-09,Rusval,BashOil,BOL
 2026-10-09,cardboard_box,"Cardboard Box",BOX
 2026-10-09,HongLJ,BeiPower,BPER
-2026-10-09,Tollerteppich,"Big Pig Foods",BPS
 2026-10-09,Upgradecap,"BT Resource Extraction Corp",BTRC
+2026-12-06,some_good_ribs,poopybum,BUM
 2026-10-09,Lometir,可爱洛米集团,C7
 2026-10-09,xflqr_,"Carbon enterprise",CAR
 2026-10-09,mmirgkaz,carbonote,CBNE
@@ -80,7 +82,6 @@ date,player,companyName,companyCode
 2026-10-09,Collywobbles,"Collywobbles Carbon",COCA
 2026-10-09,XaviSaiyan,"Composite Organic Kompany",COK
 2026-10-09,copy2,"Copy's Colonies",COPY
-2026-10-09,daniyeg,"Cultivation Orbital Quorum",COQ
 2026-10-09,BennyDaBear,"BRIEM Corp",CORP
 2026-10-09,leafage,万得冶金集团,CQK
 2026-10-09,Cirop,"Cirop Corp",CRCP
@@ -273,6 +274,7 @@ date,player,companyName,companyCode
 2026-10-09,nano_xXx,"Overpriced OWLS StufCO",OWL
 2026-11-29,oxyy,OXYTOXIN,OXY
 2026-10-09,ObamaTheLlama,Ozone,OZN
+2026-12-06,Grampe,Grampe,OZZY
 2026-10-09,TheNegotiator,"Professional Accounting",PACS
 2026-10-09,Grey_Raven,"Project Corvus",PCVS
 2026-11-01,Neboer,PandoraDynamic,PDY
@@ -317,7 +319,6 @@ date,player,companyName,companyCode
 2026-10-09,Stonk,"Space Crafting Industries",SCIN
 2026-11-01,ExceptionalS,Scalpers,SCL
 2026-10-09,Ahantate,"Saien Corp",SCN
-2026-10-09,Serzath,SerEsi,SEE
 2026-10-09,Jamesye,seter,SET
 2026-10-09,JohnnyBon2011,"SpaceFood INC",SFI
 2026-10-09,Syrim,"StarForge Materials",SFM
@@ -403,7 +404,6 @@ date,player,companyName,companyCode
 2026-10-09,YuLun,"YuLun Group",YLG
 2026-10-09,Vasesdas,YoloIndustries,YOLO
 2026-10-09,Vicicye,屿汐智能制造,YXP
-2026-10-09,Selena_Zylber,ZylberCo,ZCO
 2026-11-29,ctb625,中承营养集团,ZFCO
 2026-10-09,Liinek,"Zenith Infrastructure Group",ZIG
 2026-10-09,dingdang,DINDANG,ZJQA
