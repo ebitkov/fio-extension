@@ -1,4 +1,5 @@
 date,player,companyName,companyCode
+2026-12-14,Bobzor,"Indentured Servant",1NS
 2026-10-09,Paradigm55,AgriGain,AGRI
 2026-10-09,Spacebar,"Aether Manufacturing",AMU
 2026-10-09,Appletree23,"Apple Systems Co.",APLC
@@ -17,6 +18,7 @@ date,player,companyName,companyCode
 2026-10-09,UltraTrade,"Desilo Industries",DES
 2026-10-09,noerls,"Diamond Hands Mining Corp",DHMC
 2026-10-09,Ingeniero_Caotico,ERICORP,ECRP
+2026-12-14,EikEikEik,"Eik Inc",EIK
 2026-10-25,skiedude,Extraction,EX
 2026-10-09,Syco3737,"SYCO MANUFACTURER",FCW
 2026-10-09,Bluntz,"Fields Fuels",FLDS
@@ -80,7 +82,6 @@ date,player,companyName,companyCode
 2026-10-09,TuffyLess,TuffGooDz,TGD
 2026-10-09,Thunder_God,Thunder,THU
 2026-10-09,masonwater,TiaKia,TIA
-2026-10-09,ThunFisch,CannedTunaManufacturing,TMA
 2026-10-09,erunamo,Aristotle,TOTL
 2026-10-09,martinc1194,"TREE Company",TREC
 2026-10-09,realbandit,"The Star Business",TSB
@@ -92,4 +93,4 @@ date,player,companyName,companyCode
 2026-10-09,Woodpecker990,"Woody GmbH",WOOD
 2026-10-09,Rwinner16,"Willow Enterprises",W
 2026-10-09,McCowen,"Xenos Logistics",XL
-2026-10-09,uberscuber,"Zsarmikem Propellants",ZSME
+2026-12-14,uberscuber,"Zsarmikem Propellants",ZP

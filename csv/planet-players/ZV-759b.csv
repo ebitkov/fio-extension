@@ -26,7 +26,6 @@ date,player,companyName,companyCode
 2026-10-09,Conv0lution,"Deimos Union Syndicate",DUS
 2026-10-09,Epiccrystal,"Eden Initiative",EDIN
 2026-10-09,Bitterbrew,PlanetWorks,EIG6
-2026-10-09,ElectronWrangler,ElectronWrangler,ELWR
 2026-10-09,Dyeus_Phter,"Energetic Solutions",ESOL
 2026-10-09,EvoV,EvoV1980,EVOV
 2026-10-09,Ferrous,"Ferrous Industries",FERI
@@ -43,7 +42,7 @@ date,player,companyName,companyCode
 2026-10-09,Gnarlicious,Gnarlicious,GNAR
 2026-10-09,Gregimus,"Greg Corp",GRG
 2026-10-09,harveyG,"Harvey Industries",HAI
-2026-10-09,Harpercz,HarpCorp,HAR
+2026-12-14,HaexFlex,"Haex Flexible Solutions",HFS
 2026-10-09,SanityCat,"High Frontier Enterprises",HF
 2026-10-09,Fremen45,"Heimdall Industries",HL
 2026-10-09,Hosaki,"Hoski Industries",HOS
@@ -54,6 +53,7 @@ date,player,companyName,companyCode
 2026-10-09,Akyan,Ingenious,IF
 2026-11-15,Phantom7476,"Igneous Refined",IGRE
 2026-10-09,Immortall,Immortall,IMO
+2026-12-14,AlexVennko,"Infinitus Foundry",INFY
 2026-10-09,Aaron987,IronVein,IV14
 2026-10-09,Papercamera7709,"Engadine Maccas PSaM",JCJ
 2026-11-15,JediMindTrick,"Metal MindTricks",JMT
@@ -63,6 +63,7 @@ date,player,companyName,companyCode
 2026-10-09,Higgsy,"Khan Corp",KHAN
 2026-10-09,BooKliko,"Kliko Industries",KLI
 2026-10-09,Knarfaction,Knarfaction,KNFA
+2026-12-14,mictian,KrispCo,KRSP
 2026-10-09,Stack-boy,LittlePlanet,LBP
 2026-10-09,LiliDragon,"Lunar Eclipse",LE
 2026-10-09,AriesNation,"Lunar Forge",LF
@@ -83,6 +84,7 @@ date,player,companyName,companyCode
 2026-10-09,Fushiii,"The Myriad",MYRI
 2026-10-09,RiseofFilth,"Non-Refundable Industries",NFUN
 2026-10-09,Nikuno,"Nikuno Corp",NIKU
+2026-12-14,Nekkar,Nekkar,NKK
 2026-10-09,Korm,"Nameless One",NLS
 2026-10-09,zzuucckk,"The New Mars Project",NMP
 2026-10-09,DarrenWebber,Newton17,NRST
@@ -121,6 +123,7 @@ date,player,companyName,companyCode
 2026-10-09,MarauderW,"Tharsis Forge Industries",TFIN
 2026-10-09,TuffyLess,TuffGooDz,TGD
 2026-10-09,hugebo,Hugob,THX
+2026-12-14,Trelar,"TnK Logistics",TNK
 2026-10-09,LargeFoot,SmallToes,TOES
 2026-10-09,martinc1194,"TREE Company",TREC
 2026-10-09,,JETron,TRON
@@ -140,6 +143,6 @@ date,player,companyName,companyCode
 2026-10-09,Medos,Allayas,YAS
 2026-10-09,Killer656520,"Zenith Industries",ZI
 2026-10-09,Elder_Panda,"Panda Express",ZOO
+2026-12-14,uberscuber,"Zsarmikem Propellants",ZP
 2026-10-09,cyrilk,"Zeiss Cooperative",ZSC
-2026-10-09,uberscuber,"Zsarmikem Propellants",ZSME
 2026-10-09,Zatanin,ZatanBuilds,ZTN

@@ -3,12 +3,11 @@ date,player,companyName,companyCode
 2026-10-09,ppurjahn,TheCarbonCandy,2DF5
 2026-10-09,mooninrain,April,A4
 2026-10-09,Goldreaver,"Axiomatic Astra Industries",AAI
-2026-10-09,JonteH10,Intervarta,AFSD
+2026-12-14,shuimu,Agri-Corp,ACZ
 2026-10-09,Mxvet,Agritex,AGTX
 2026-10-09,RayKowalchuk,"homo ahimsa Unlimited",AHIM
 2026-10-09,Morduur,"Artanes Inc",AI
 2026-10-09,Ajitama,AjiTorch,AJI
-2026-10-09,Soltrac,"Almadraba Prod",ALMA
 2026-10-09,DarkerThanBlack,Alquio,ALQ
 2026-10-09,AlexiPetrikov,"ALXI AGRICULTURE",ALXR
 2026-10-09,xStitchx,"Amaterasu Biotech",AMBT
@@ -58,6 +57,8 @@ date,player,companyName,companyCode
 2026-10-09,Dotor,"Food For Mouth",FFM
 2026-10-09,ThunderNG,"Fonderie Hélios 7",FHL7
 2026-10-09,akjyd,丰斯科技集团,FONS
+2026-12-14,Afan,"Ferrous Dynamics",FRDY
+2026-12-14,Louis_Atreides,Fremen,FRE
 2026-10-09,Taylsa,"Firana Space Corporation",FSC
 2026-10-09,Lou_Valentine,"Arcadia Corp",FUCK
 2026-10-09,YanHua,"Fireworks Industry",FWID
@@ -68,6 +69,7 @@ date,player,companyName,companyCode
 2026-10-09,Goobydooby2211,"goofy goobers",GGB
 2026-10-09,reddead_solo,Gingerstan,GG
 2026-10-09,flyjosh,"green mining",GMI
+2026-12-14,HisCursedness,"Mangoose Inc",GOOS
 2026-10-09,gepitis,GEP-OFFICE,GPO
 2026-11-08,Greed_Incorporated,"Greed Incorporated",GREI
 2026-10-09,Thohorn,"Grunn Resources",GRS
@@ -97,7 +99,6 @@ date,player,companyName,companyCode
 2026-10-09,Sargkhul,LukibertusINC,LBI
 2026-10-09,smallw,"Large Farm Company",LFCO
 2026-11-23,KAMISAMA223,联合果品INS,LHGP
-2026-10-09,SilantroRice,LOBSTER,LOBS
 2026-10-09,--SCHAITR--,"Lumerz LLP",LUME
 2026-10-09,luqw,LuqWi,LUQ
 2026-10-09,GoyHunter,ILM4M,M4M
@@ -138,10 +139,13 @@ date,player,companyName,companyCode
 2026-10-09,A4Skyhawk,"Planet Propulsion Limited",PPL
 2026-10-09,Procur,Procur,PR0
 2026-10-09,Slashing,"Prospero Smelting Co",PSCO
+2026-12-14,cnu,CNUSK,Q13
 2026-10-09,ml22,哈吉米集团,QDL
 2026-10-09,Absolutno,Quark,QRK
+2026-12-14,Borkos,QWERTY69,QWE6
 2026-11-29,RestOwner,RestAurantCn,RACN
 2026-10-11,RANDom1,"RAND Corporation",RAND
+2026-12-14,FluffyMomo,"Reaction Corp",REAC
 2026-10-09,Opyung,"Red Front Collective",REDF
 2026-10-09,Relm,AgriRelm,RELM
 2026-10-09,RGB.WOODEN.FISH,RGBFISH,RGB
@@ -163,7 +167,6 @@ date,player,companyName,companyCode
 2026-10-09,void_shelby,"shelby company limited",SHB
 2026-11-01,DeposeE,Franco,SIRE
 2026-10-09,Souki,"Souki Inc",SKC
-2026-10-09,stretch_65,"Skilcraft Logistics",SKLC
 2026-11-01,Kacrolos,"Space Metal Company",SMCK
 2026-10-09,HanCholo,BurningPlants,SMOK
 2026-10-09,Matta,"Space Frontier Seller",SPFS
@@ -188,7 +191,6 @@ date,player,companyName,companyCode
 2026-10-18,macacocaco,"Voidsteel Consortium",VCM
 2026-10-09,KyZekk,"Void Dragon Logistics",VDL
 2026-10-09,F1L7H,"Void Expansion Inc",VE
-2026-10-09,Velczer,"Velczer Industries",VI
 2026-11-01,Zaburn,VERONIV,VRN
 2026-10-09,VEB152,"VVB Steel and Ore Company",VSO
 2026-10-09,KStam,Vitae,VTA

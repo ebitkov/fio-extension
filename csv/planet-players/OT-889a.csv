@@ -1,6 +1,7 @@
 date,player,companyName,companyCode
 2026-10-09,0M,OMIncorporatedIndustries,0MII
 2026-10-09,0x24,h0x0048,0X48
+2026-12-14,,hhhhh,15MM
 2026-10-09,2theshadow,"Twotheshadow's Metal",2SM
 2026-10-09,,"Hirasaka Heavy Holdings",3H3X
 2026-10-11,,"Forty Thieves",40T
@@ -18,12 +19,11 @@ date,player,companyName,companyCode
 2026-10-09,Podoprigor_Dmitriy,"Чёрный волк",BLWL
 2026-10-09,Thorbo,Bingfly,BNGF
 2026-10-18,,Blueprients,BPSC
-2026-10-09,90_CaI,"Core Astral Industries",CAI2
+2026-12-14,,CARGONI21,CARG
 2026-10-09,,"CBX Carbon Farm Solutions",CBXC
 2026-10-09,Pas.deChat,"Cronus Enterprises",CE
 2026-10-09,ceejayoz,ceejayoz,CJOZ
 2026-10-11,,Pachakutiq0601,CKTQ
-2026-10-09,,Coneptex,CNPX
 2026-10-09,,"Crapco inc",CRAP
 2026-10-09,Cirop,"Cirop Corp",CRCP
 2026-10-09,iseesee,"Daybreak Star Enterprises",DBSE
@@ -33,7 +33,6 @@ date,player,companyName,companyCode
 2026-10-09,,"Doople Inc",DOOP
 2026-10-09,Jackabatrol,"Draconis Product Corporation",DRPC
 2026-11-15,,"Daedalus Systems Engineering",DSE
-2026-10-18,,大肥鱼工业,DSHI
 2026-11-23,,"DW Corp",DWC
 2026-11-08,PepeIsLepen,DwarfManufacturing,DWF
 2026-11-08,nbq,ECCCC,ECCC
@@ -53,6 +52,7 @@ date,player,companyName,companyCode
 2026-10-09,-butterfly-,FeedTheUniverse,FTU
 2026-10-09,pfeifenson,FoxUnityTwo,FU2
 2026-10-09,FENGXI0517,枫曦联合制造,FX00
+2026-12-14,,"Glenn's Galley Gadgetry",GLGG
 2026-10-09,YarHarHardyHar,"The General",GNL
 2026-10-09,grau,Graue,GRA
 2026-10-09,clanogrady,"Gradaigh Family Metals",GRFM
@@ -62,7 +62,6 @@ date,player,companyName,companyCode
 2026-10-09,Hevlikn,"Hevlikn Industries",HEVI
 2026-11-01,Reafian,"Hexadecane Hucksters",HEX
 2026-10-09,Ramielhl,"Hammond Robotics",HMRB
-2026-10-09,Brownieus,"Icarus Expeditions",IEDS
 2026-10-09,Anduin,"Int'l Import-Export Trading Co",IIET
 2026-10-09,Wassah,"Indy ventures",INDV
 2026-10-09,,IntoHellYaGo,INTO
@@ -71,6 +70,7 @@ date,player,companyName,companyCode
 2026-10-09,JaySix,"JoshCo Fuels",JCF
 2026-10-09,JCham,"JCS Industries",JCS
 2026-10-09,UniversalTrader44,"JET Manufacturing and Products",JMP
+2026-12-14,,"ANVIL CO",JOPA
 2026-10-09,,JORPEL,JRPL
 2026-12-06,,"Kallista Chip Manufacturing Co",KCMC
 2026-10-09,AntiTrianGle,Khan's-cop,KHSC
@@ -85,21 +85,23 @@ date,player,companyName,companyCode
 2026-10-09,Danico,"Longman Strategy and Operation",LONG
 2026-10-09,,loogcatt,LOOG
 2026-10-09,--SCHAITR--,"Lumerz LLP",LUME
+2026-12-14,,"LYNX Corporation",LYNX
 2026-10-09,,m1903,M19
 2026-10-09,Nazzeth,"Mage Systems",MAGE
 2026-11-15,emperor66,M-Global,MGLB
 2026-10-09,Pizzzaaa,"Magnetic Holdings",MHC
+2026-12-14,,"Mushashi Heavy Industries",MHIA
 2026-10-09,Mking,Mking,MKC
 2026-10-09,StJoseMary,美杜莎制造,MMCC
 2026-10-09,bobnobrain,Xenofungus,MUSH
 2026-10-09,iHateAnime,Miniverse,MV
-2026-10-09,,MiningWonder,MW11
 2026-10-09,,"NEO Industrial Holdings",NEOI
 2026-11-15,neverisland,neverisland,NISD
 2026-10-09,Age-Kahn,"North Star Group",NSG
 2026-10-09,Kazuma_Muyo,"NIGHTWOLF EXPORTS",NWE
 2026-10-09,Denis16_08_rus,От-Че,OCHE
 2026-11-29,,Ohoders,OHO
+2026-12-14,MrBoneCrash,Omega,OMGA
 2026-10-09,SquishyScot,"Squishy Materials",ORE
 2026-10-09,Orbis,Orbis,ORS
 2026-12-06,,AI-Driven,PDLC
@@ -114,7 +116,6 @@ date,player,companyName,companyCode
 2026-10-09,starWanderer,"Rise of Mining Star",RMS
 2026-12-06,,ARCADIAS00999,S099
 2026-10-09,SebOfBorg1,SebOfBorg1,SB1
-2026-10-09,,"bonet boys",SBF
 2026-10-09,Stonk,"Space Crafting Industries",SCIN
 2026-10-09,,"Sandbox Industries",SDBX
 2026-10-09,MDIllini,"Serenity Exploration Corp",SEC
@@ -123,9 +124,9 @@ date,player,companyName,companyCode
 2026-10-09,SIGES,"SIGES CO Ltd",SIG
 2026-11-23,,"Silco Manufacturing",SLM
 2026-10-09,,SpaceK,SPCK
-2026-10-18,,星际尖峰公司,SPE
 2026-10-09,Lib,SpaceTec,SPTC
 2026-12-06,,SigmaSystemsIntergrated,SSI4
+2026-12-14,weskull.tg,"Shinsei Kagaku",SSKG
 2026-10-09,Stokovich,"Stock Trading Inc",STOK
 2026-10-09,SP4X,SPXv2,SXX
 2026-10-09,550A-SY-Nth,守夜4th,SY4
@@ -151,7 +152,7 @@ date,player,companyName,companyCode
 2026-10-09,CptWaffles,Waffles.inc,WINC
 2026-10-09,Woodpecker990,"Woody GmbH",WOOD
 2026-10-09,nuclearbowel,"Warp Industries",WPI
-2026-10-09,,XiaKeXing,XIA
 2026-10-09,Zenton8787,"Yoshi Corp",YOS
 2026-10-09,Vicicye,屿汐智能制造,YXP
 2026-11-01,,"Zenith Quantum Fabrication",ZQF
+2026-12-14,,Buymystuff,ZXCV

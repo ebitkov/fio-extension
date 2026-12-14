@@ -2,6 +2,7 @@ date,player,companyName,companyCode
 2026-10-09,WittySchisms,White,10T
 2026-10-09,AlphaActual_01,"A_A Holdings",AAH
 2026-10-09,Ace_Ambers,"Amber Corp",ACO
+2026-12-14,KurisuMurei,"Avalon Carbon Requisions",ACRE
 2026-10-09,Valgard,"Adorian Galactic Trade",AGT
 2026-10-09,Spacebar,"Aether Manufacturing",AMU
 2026-10-09,Thunderchief,"Advanced Metal Works",AMW
@@ -26,7 +27,9 @@ date,player,companyName,companyCode
 2026-10-09,LaenUnder,"Laying Under Dirt Inc",DIRT
 2026-10-09,Meatbeam,"Dark Matter Drilling Co",DMX
 2026-10-09,Barad,EagleIs,EIC
+2026-12-14,EikEikEik,"Eik Inc",EIK
 2026-10-09,eminence32,"Eminence Heavy Industries",EM32
+2026-12-14,HikoriHawky,"Eunha Industries",ENHA
 2026-10-09,Boombastic,"Boom Chems",ES
 2026-10-09,Aahz,"ExoFab Industries",EXOF
 2026-10-09,Ehyeh_Asher,"EY3 AM",EY3
@@ -42,6 +45,7 @@ date,player,companyName,companyCode
 2026-10-09,Anpache,Hexaco,HXC
 2026-10-09,Weiiswurst,"Industry Squared",II
 2026-12-06,93sign,"Iron Paws Corporation",IPC
+2026-12-14,Interstellar_Trade,"Interstellar Trade Association",ITDA
 2026-10-09,Izeklias,"Izeklias Industries",IZK
 2026-10-09,Papi2Caca,"Jelly Inc",JLY
 2026-10-09,Whovian64,Kaindustries,KAND
@@ -51,6 +55,7 @@ date,player,companyName,companyCode
 2026-10-09,knottly,"Knott Interplanetary",KNIN
 2026-10-09,Kieknight,"Knight Industries",KNI
 2026-10-09,tackle,"KSS Robotics",KSS
+2026-12-14,AngryK1tten,K1ttenCorp,KT
 2026-10-09,,"KAWA Uponor Governance",KUPO
 2026-10-09,AriesNation,"Lunar Forge",LF
 2026-10-09,rtyphantom,"Lucid Intersect",LIX
@@ -98,7 +103,6 @@ date,player,companyName,companyCode
 2026-10-09,Taiyi,"Taiyi Bureau",TA
 2026-10-09,lilbit,"The Greater Goods",TGG
 2026-10-09,Thunder_God,Thunder,THU
-2026-10-09,ThunFisch,CannedTunaManufacturing,TMA
 2026-10-09,realbandit,"The Star Business",TSB
 2026-10-09,NorseFTX,"Under Night In Baguette",UNIB
 2026-10-09,UGameGerm,"United Tech",UTC

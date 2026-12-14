@@ -88,7 +88,6 @@ date,player,companyName,companyCode
 2026-10-09,Barabbas,"Haberdashery Inc",HABE
 2026-10-09,harveyG,"Harvey Industries",HAI
 2026-11-01,Leathlord,"Halo Metals",HALO
-2026-10-09,Harpercz,HarpCorp,HAR
 2026-10-09,Roche,"Martian Medical",HEAL
 2026-10-09,,"Antares Ascendant",HEPH
 2026-10-09,Rhymelite,"Hayashida Fray Holding",HFH
@@ -120,6 +119,7 @@ date,player,companyName,companyCode
 2026-10-09,,"Kawakawa, Inc",KAWA
 2026-10-09,Choody,"Kmart-Blockbuster Mining Corp",KBMC
 2026-10-09,jvaler,Ko-Combine,KCB
+2026-12-14,Koschinov,KSCHV,KCV
 2026-10-25,KeKe,可可无限资本,KEKE
 2026-10-09,Higgsy,"Khan Corp",KHAN
 2026-10-09,kaij,"Water Logistic",KJ
@@ -182,7 +182,6 @@ date,player,companyName,companyCode
 2026-10-09,RestOwner,RestAurantCn,RACN
 2026-10-09,Rajkhit,"Rahej Incorporated",RAH
 2026-10-09,Ravve,Rampany,RAMP
-2026-10-09,Discommodity,"Republic of Ceres",RC
 2026-10-09,Keelwright,"Riftkeel Yards",REY
 2026-10-09,huotianxiahu,RocketLeague,RLCN
 2026-10-11,RomEvg,"Rossak Metalworks",ROX
@@ -225,6 +224,7 @@ date,player,companyName,companyCode
 2026-10-09,TuffyLess,TuffGooDz,TGD
 2026-10-09,lilbit,"The Greater Goods",TGG
 2026-10-09,masonwater,TiaKia,TIA
+2026-12-14,,"Tina Services",TINA
 2026-10-09,Tanaba,Tiilaris,TLRS
 2026-10-09,BlueOrange,"Transparent Motives Inc",TMI
 2026-10-09,LargeFoot,SmallToes,TOES
@@ -254,6 +254,6 @@ date,player,companyName,companyCode
 2026-10-09,YuLun,"YuLun Group",YLG
 2026-10-09,,"Zeiss Enterprises",ZEIS
 2026-10-09,Killer656520,"Zenith Industries",ZI
+2026-12-14,uberscuber,"Zsarmikem Propellants",ZP
 2026-10-09,cyrilk,"Zeiss Cooperative",ZSC
-2026-10-09,uberscuber,"Zsarmikem Propellants",ZSME
 2026-11-29,Mizuki_OwO,瑞希株式会社,Z
