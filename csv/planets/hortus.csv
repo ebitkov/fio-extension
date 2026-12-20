@@ -1,20 +1,20 @@
 naturalId,name,surface,gravity,temperature,pressure,pioneers,pioneerDifference,openPioneerJobs,settlers,settlerDifference,openSettlerJobs,technicians,technicianDifference,openTechnicianJobs,engineers,engineerDifference,openEngineerJobs,scientists,scientistDifference,openScientistJobs,cogcStatus,cogcProgram,playerSites,jumpsToAI1,jumpsToCI1,jumpsToCI2,jumpsToIC1,jumpsToNC1
-AJ-293a,Damascus,rocky,normal,normal,normal,7831,-131,0,4362,83,0,1911,44,0,5,4,0,0,0,0,ACTIVE,FOOD_INDUSTRIES,12,11,16,22,5,11
+AJ-293a,Damascus,rocky,normal,normal,normal,8831,400,0,4381,19,0,1823,-88,0,3,-2,0,0,0,0,ACTIVE,FOOD_INDUSTRIES,14,11,16,22,5,11
 AJ-293b,AJ-293b,rocky,normal,normal,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,PLANNED,,0,11,16,22,5,11
 AJ-293c,AJ-293c,rocky,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,16,22,5,11
 AJ-293d,AJ-293d,rocky,normal,low,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,16,22,5,11
 AJ-293e,AJ-293e,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,16,22,5,11
 AJ-293f,AJ-293f,gaseous,high,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,16,22,5,11
-AJ-293g,AJ-293g,gaseous,normal,low,normal,3978,16,0,589,59,0,1,0,0,0,0,0,0,0,0,ACTIVE,,5,11,16,22,5,11
+AJ-293g,AJ-293g,gaseous,normal,low,normal,4074,96,0,644,55,0,1,0,0,0,0,0,0,0,0,ACTIVE,,5,11,16,22,5,11
 AJ-575a,AJ-575a,rocky,normal,high,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,16,22,5,11
 AJ-575b,AJ-575b,rocky,low,normal,low,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,16,22,5,11
 AJ-575c,AJ-575c,rocky,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,16,22,5,11
 AJ-575d,AJ-575d,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,16,22,5,11
 AJ-575e,AJ-575e,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,16,22,5,11
 AJ-575f,AJ-575f,gaseous,high,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,16,22,5,11
-AJ-946a,"Rock II",rocky,normal,high,normal,13304,1275,0,1179,170,0,1,0,0,0,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,22,10,15,21,4,10
-AJ-946b,"Benji World",rocky,normal,normal,high,1346,-55,0,1191,-4,0,572,-46,0,3,-2,0,1,0,0,ACTIVE,CONSTRUCTION,4,10,15,21,4,10
-AJ-946c,AJ-946c,rocky,normal,low,normal,5493,-104,0,10806,505,0,1095,48,0,3,-1,0,0,0,0,ACTIVE,CHEMISTRY,15,10,15,21,4,10
+AJ-946a,"Rock II",rocky,normal,high,normal,15738,1634,0,1375,196,0,1,0,0,0,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,25,10,15,21,4,10
+AJ-946b,"Benji World",rocky,normal,normal,high,1317,-29,0,1192,1,0,521,-51,0,2,-1,0,1,0,0,ACTIVE,CONSTRUCTION,4,10,15,21,4,10
+AJ-946c,AJ-946c,rocky,normal,low,normal,5594,-99,0,10832,26,0,1081,-14,0,2,-1,0,0,0,0,ACTIVE,CHEMISTRY,15,10,15,21,4,10
 AJ-946d,AJ-946d,rocky,normal,low,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,10,15,21,4,10
 AJ-946e,AJ-946e,rocky,normal,low,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,10,15,21,4,10
 AJ-946f,AJ-946f,rocky,normal,low,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,10,15,21,4,10
@@ -23,7 +23,7 @@ AJ-946h,AJ-946h,gaseous,high,low,normal,2,0,0,2,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,10
 AJ-946i,AJ-946i,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,10,15,21,4,10
 AJ-946j,AJ-946j,rocky,normal,low,high,2095,0,0,2,0,0,1,0,0,0,0,0,0,0,0,NONE,,3,10,15,21,4,10
 BN-299a,BN-299a,rocky,normal,high,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
-BN-299b,BN-299b,rocky,normal,high,normal,207,-52,0,7,-2,0,0,0,0,0,0,0,0,0,0,ACTIVE,,0,-1,-1,-1,-1,-1
+BN-299b,BN-299b,rocky,normal,high,normal,85,-21,0,2,-1,0,0,0,0,0,0,0,0,0,0,ACTIVE,,0,-1,-1,-1,-1,-1
 BN-299c,BN-299c,rocky,normal,high,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
 BN-299d,Aranya,rocky,normal,normal,normal,1467,-166,0,415,-97,0,1,0,0,0,0,0,0,0,0,ACTIVE,AGRICULTURE,1,-1,-1,-1,-1,-1
 BN-299e,BN-299e,rocky,normal,normal,high,1511,-290,0,2,0,0,1,0,0,0,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,1,-1,-1,-1,-1,-1
@@ -32,7 +32,7 @@ BN-299g,BN-299g,gaseous,high,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1
 BN-299h,BN-299h,gaseous,high,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
 BN-386a,BN-386a,rocky,normal,high,low,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
 BN-386b,BN-386b,rocky,normal,low,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
-BN-386c,BN-386c,rocky,normal,low,normal,1100,-17,0,28,-8,0,1,0,0,0,0,0,0,0,0,ACTIVE,FOOD_INDUSTRIES,1,-1,-1,-1,-1,-1
+BN-386c,BN-386c,rocky,normal,low,normal,1100,0,0,22,-6,0,1,0,0,0,0,0,0,0,0,ACTIVE,FOOD_INDUSTRIES,1,-1,-1,-1,-1,-1
 BN-386d,BN-386d,rocky,normal,low,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
 BN-386e,BN-386e,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
 BN-386f,BN-386f,gaseous,high,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
@@ -73,28 +73,28 @@ BN-901c,BN-901c,rocky,normal,low,low,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1
 BN-901d,BN-901d,rocky,normal,low,low,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
 BN-901e,BN-901e,rocky,normal,low,low,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
 BN-901f,BN-901f,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
-BN-908a,BN-908a,rocky,normal,high,high,10,-2,0,2,0,0,1,0,0,0,0,0,0,0,0,ACTIVE,,0,-1,-1,-1,-1,-1
-BN-908b,"Rhenos Pater",rocky,normal,normal,high,7842,141,0,2,0,0,1,0,0,0,0,0,0,0,0,ACTIVE,METALLURGY,8,-1,-1,-1,-1,-1
+BN-908a,BN-908a,rocky,normal,high,high,8,-2,0,2,0,0,1,0,0,0,0,0,0,0,0,ACTIVE,,0,-1,-1,-1,-1,-1
+BN-908b,"Rhenos Pater",rocky,normal,normal,high,8027,385,0,2,0,0,1,0,0,0,0,0,0,0,0,ACTIVE,METALLURGY,8,-1,-1,-1,-1,-1
 BN-908c,BN-908c,rocky,normal,low,low,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
-BN-908d,BN-908d,rocky,normal,low,low,616,-84,0,129,-22,0,1,0,0,0,0,0,0,0,0,ON_STRIKE,,1,-1,-1,-1,-1,-1
-BN-908e,BN-908e,gaseous,normal,low,normal,45,-11,0,2,0,0,1,0,0,0,0,0,0,0,0,ON_STRIKE,,0,-1,-1,-1,-1,-1
+BN-908d,BN-908d,rocky,normal,low,low,514,-102,0,105,-24,0,1,0,0,0,0,0,0,0,0,ON_STRIKE,,1,-1,-1,-1,-1,-1
+BN-908e,BN-908e,gaseous,normal,low,normal,36,-9,0,2,0,0,1,0,0,0,0,0,0,0,0,ON_STRIKE,,0,-1,-1,-1,-1,-1
 BN-908f,BN-908f,gaseous,high,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
 BN-908g,BN-908g,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
-BS-531a,BS-531a,rocky,normal,low,normal,8677,-397,0,4141,-343,0,1,0,0,0,0,0,0,0,0,ACTIVE,AGRICULTURE,9,8,13,19,2,8
-BS-531b,BS-531b,rocky,normal,low,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,ACTIVE,WORKFORCE_PIONEERS,1,8,13,19,2,8
-BS-658a,BS-658a,rocky,normal,low,high,2075,-20,0,631,-14,0,1,0,0,0,0,0,0,0,0,ACTIVE,,2,9,14,20,3,9
+BS-531a,BS-531a,rocky,normal,low,normal,8362,-315,0,3904,-237,0,1,0,0,0,0,0,0,0,0,ACTIVE,AGRICULTURE,9,8,13,19,2,8
+BS-531b,BS-531b,rocky,normal,low,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,ACTIVE,FOOD_INDUSTRIES,1,8,13,19,2,8
+BS-658a,BS-658a,rocky,normal,low,high,2047,-28,0,659,28,0,1,0,0,0,0,0,0,0,0,ACTIVE,AGRICULTURE,2,9,14,20,3,9
 BS-658b,BS-658b,rocky,normal,low,high,928,0,0,2,0,0,1,0,0,0,0,0,0,0,0,ON_STRIKE,,1,9,14,20,3,9
-BS-658c,BS-658c,rocky,normal,low,high,1442,0,0,2,0,0,1,0,0,0,0,0,0,0,0,ACTIVE,FOOD_INDUSTRIES,1,9,14,20,3,9
-BS-658d,BS-658d,rocky,normal,low,low,1757,171,1934,2,0,0,1,0,0,0,0,0,0,0,0,ACTIVE,FOOD_INDUSTRIES,2,9,14,20,3,9
-BS-658e,"Dou Jiang",rocky,normal,low,normal,41990,-1556,0,2369,231,0,126,-22,0,1,1,0,0,0,0,ACTIVE,FOOD_INDUSTRIES,38,9,14,20,3,9
-BS-658f,BS-658f,gaseous,normal,low,normal,829,-11,0,432,11,0,3,-1,0,0,0,0,0,0,0,ON_STRIKE,,1,9,14,20,3,9
+BS-658c,BS-658c,rocky,normal,low,high,1827,185,558,2,0,0,1,0,0,0,0,0,0,0,0,ACTIVE,FOOD_INDUSTRIES,2,9,14,20,3,9
+BS-658d,BS-658d,rocky,normal,low,low,2131,374,1763,2,0,0,1,0,0,0,0,0,0,0,0,ACTIVE,FOOD_INDUSTRIES,2,9,14,20,3,9
+BS-658e,"Dou Jiang",rocky,normal,low,normal,42419,-371,0,2576,207,0,100,-26,0,1,0,0,0,0,0,ACTIVE,FOOD_INDUSTRIES,41,9,14,20,3,9
+BS-658f,BS-658f,gaseous,normal,low,normal,819,-10,11,442,10,0,2,-1,0,0,0,0,0,0,0,ON_STRIKE,,1,9,14,20,3,9
 BS-658g,BS-658g,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,9,14,20,3,9
 BS-658h,BS-658h,gaseous,high,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,9,14,20,3,9
 BS-658i,BS-658i,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,9,14,20,3,9
 BS-658j,BS-658j,rocky,normal,low,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,9,14,20,3,9
 BS-788a,BS-788a,rocky,normal,high,low,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,8,13,19,2,8
 BS-788b,BS-788b,rocky,normal,high,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,8,13,19,2,8
-BS-788c,"Nova Honshu",rocky,normal,normal,normal,147535,-3481,0,61437,279,0,2452,266,214,1,-1,0,1,0,0,ACTIVE,MANUFACTURING,199,8,13,19,2,8
+BS-788c,"Nova Honshu",rocky,normal,normal,normal,146219,-1916,0,61920,483,0,2718,266,0,1,0,0,1,0,0,ACTIVE,MANUFACTURING,201,8,13,19,2,8
 BS-788d,BS-788d,rocky,normal,low,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,8,13,19,2,8
 BS-788e,BS-788e,rocky,normal,low,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,8,13,19,2,8
 BS-788f,BS-788f,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,8,13,19,2,8
@@ -124,7 +124,7 @@ EE-223g,EE-223g,gaseous,high,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1
 EE-223h,EE-223h,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
 EE-223i,EE-223i,rocky,low,low,low,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
 EE-233a,EE-233a,rocky,normal,high,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
-EE-233b,EE-233b,rocky,normal,normal,normal,1793,0,0,2,0,0,1,0,0,0,0,0,0,0,0,ACTIVE,,2,-1,-1,-1,-1,-1
+EE-233b,EE-233b,rocky,normal,normal,normal,1793,0,0,2,0,0,1,0,0,0,0,0,0,0,0,ON_STRIKE,,2,-1,-1,-1,-1,-1
 EE-233c,EE-233c,rocky,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
 EE-233d,EE-233d,rocky,normal,low,low,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
 EE-233e,EE-233e,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
@@ -144,21 +144,21 @@ EE-981e,EE-981e,rocky,normal,low,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-
 EE-981f,EE-981f,rocky,normal,low,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
 EE-981g,EE-981g,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
 FK-037a,FK-037a,rocky,normal,high,high,496,41,145,2,0,0,1,0,0,0,0,0,0,0,0,NONE,,1,10,15,21,4,10
-FK-037b,FK-037b,rocky,normal,high,high,15033,-709,0,4,-1,0,1,0,0,0,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,12,10,15,21,4,10
-FK-037c,FK-037c,rocky,normal,low,normal,7456,164,0,20049,34,0,1158,-150,0,1,0,0,0,0,0,ACTIVE,CHEMISTRY,21,10,15,21,4,10
+FK-037b,FK-037b,rocky,normal,high,high,14380,-653,0,3,-1,0,1,0,0,0,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,12,10,15,21,4,10
+FK-037c,FK-037c,rocky,normal,low,normal,8302,846,0,20069,20,0,1065,-93,0,1,0,0,0,0,0,ACTIVE,CHEMISTRY,21,10,15,21,4,10
 FK-037d,FK-037d,rocky,normal,low,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,10,15,21,4,10
-FK-037e,FK-037e,gaseous,normal,low,normal,763,-9,0,219,9,0,1,-1,0,0,0,0,0,0,0,ACTIVE,CONSTRUCTION,1,10,15,21,4,10
+FK-037e,FK-037e,gaseous,normal,low,normal,753,-10,0,227,8,0,1,0,0,0,0,0,0,0,0,ACTIVE,CONSTRUCTION,1,10,15,21,4,10
 FK-037f,Toktu,gaseous,high,low,normal,15332,0,0,2,0,0,1,0,0,0,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,15,10,15,21,4,10
 FK-037g,FK-037g,gaseous,high,low,normal,1069,0,0,2,0,0,1,0,0,0,0,0,0,0,0,ON_STRIKE,,2,10,15,21,4,10
 FK-317a,FK-317a,rocky,normal,low,normal,2,0,0,2,0,0,1,0,0,1,0,0,0,0,0,PLANNED,,0,9,14,20,3,9
-FK-317b,FK-317b,rocky,normal,normal,high,2529,-164,0,2,0,0,1,0,0,0,0,0,0,0,0,ACTIVE,METALLURGY,2,9,14,20,3,9
+FK-317b,FK-317b,rocky,normal,normal,high,2332,-197,0,2,0,0,1,0,0,0,0,0,0,0,0,ACTIVE,METALLURGY,2,9,14,20,3,9
 FK-317c,FK-317c,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,9,14,20,3,9
 FK-317d,FK-317d,rocky,normal,low,high,12,-3,0,2,0,0,1,0,0,0,0,0,0,0,0,NONE,,0,9,14,20,3,9
 FK-317e,FK-317e,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,9,14,20,3,9
 FK-794a,FK-794a,rocky,normal,high,low,1157,0,0,2,0,0,1,0,0,1,0,0,0,0,0,ON_STRIKE,,1,11,16,22,5,11
-FK-794b,Boucher,rocky,normal,normal,normal,456895,-565,0,6662,-976,0,104,-13,0,1,0,0,1,0,0,ACTIVE,RESOURCE_EXTRACTION,427,11,16,22,5,11
-FK-794c,Epicier,rocky,normal,low,normal,67886,924,898,1495,-131,0,1,0,0,0,0,0,0,0,0,ACTIVE,FOOD_INDUSTRIES,61,11,16,22,5,11
-FK-794d,FK-794d,rocky,normal,low,low,39442,-451,0,25260,-88,0,1,0,0,1,0,0,0,0,0,ACTIVE,AGRICULTURE,46,11,16,22,5,11
+FK-794b,Boucher,rocky,normal,normal,normal,456344,-551,0,5862,-800,0,96,-8,0,1,0,0,1,0,0,ACTIVE,RESOURCE_EXTRACTION,427,11,16,22,5,11
+FK-794c,Epicier,rocky,normal,low,normal,70850,2364,2734,1446,-49,0,1,0,0,0,0,0,0,0,0,ACTIVE,FOOD_INDUSTRIES,64,11,16,22,5,11
+FK-794d,FK-794d,rocky,normal,low,low,39391,-251,0,25254,-6,0,1,0,0,1,0,0,0,0,0,ACTIVE,AGRICULTURE,47,11,16,22,5,11
 FK-794e,FK-794e,rocky,normal,low,high,3530,-67,0,229,-17,0,1,0,0,0,0,0,0,0,0,ACTIVE,,5,11,16,22,5,11
 FK-794f,FK-794f,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,16,22,5,11
 FK-794g,FK-794g,gaseous,high,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,16,22,5,11
@@ -209,7 +209,7 @@ GH-827c,GH-827c,rocky,normal,normal,low,1846,0,0,2,0,0,1,0,0,0,0,0,0,0,0,ON_STRI
 GH-827d,GH-827d,rocky,normal,low,low,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
 GH-827e,GH-827e,rocky,normal,low,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
 GH-827f,GH-827f,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
-GY-252a,GY-252a,rocky,normal,high,low,9661,471,0,138,6,0,28,0,52,1,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,10,12,15,23,4,9
+GY-252a,GY-252a,rocky,normal,high,low,9621,-40,0,156,18,0,28,0,52,1,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,10,12,15,23,4,9
 GY-252b,GY-252b,rocky,low,high,low,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,PLANNED,,0,12,15,23,4,9
 GY-252c,GY-252c,rocky,normal,low,low,6846,0,0,5,-2,0,1,0,0,0,0,0,0,0,0,ACTIVE,METALLURGY,6,12,15,23,4,9
 GY-252d,GY-252d,rocky,normal,low,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,PLANNED,,0,12,15,23,4,9
@@ -222,9 +222,9 @@ GY-919b,GY-919b,rocky,normal,low,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,1
 GY-919c,GY-919c,rocky,normal,low,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,14,22,3,8
 GY-919d,GY-919d,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,14,22,3,8
 GY-986a,GY-986a,rocky,normal,low,high,2168,0,0,2,0,0,1,0,0,0,0,0,0,0,0,ACTIVE,,2,13,16,24,5,10
-GY-986b,GY-986b,rocky,normal,low,normal,14,-3,0,1259,-6,0,1294,-175,0,1,0,0,0,0,0,ACTIVE,ELECTRONICS,4,13,16,24,5,10
+GY-986b,GY-986b,rocky,normal,low,normal,11,-3,0,1249,-10,0,1234,-60,0,1,0,0,0,0,0,ACTIVE,ELECTRONICS,4,13,16,24,5,10
 GY-986c,GY-986c,rocky,normal,low,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,13,16,24,5,10
-GY-986d,GY-986d,rocky,normal,low,normal,130,-2,0,307,-2,0,285,1,0,340,3,53,1,0,0,ACTIVE,CHEMISTRY,2,13,16,24,5,10
+GY-986d,GY-986d,rocky,normal,low,normal,128,-2,0,305,-2,0,287,2,0,392,52,50,1,0,0,ACTIVE,CHEMISTRY,2,13,16,24,5,10
 GY-986e,GY-986e,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,13,16,24,5,10
 GY-986f,GY-986f,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,13,16,24,5,10
 GY-986g,GY-986g,gaseous,normal,low,normal,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,NONE,,0,13,16,24,5,10
@@ -281,15 +281,15 @@ IA-093e,IA-093e,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,
 IA-093f,IA-093f,gaseous,high,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,7,10,16,5,11
 IA-093g,IA-093g,gaseous,high,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,7,10,16,5,11
 IA-151a,IA-151a,rocky,normal,high,low,157,-30,0,780,-12,0,2615,-8,0,1159,18,0,1,0,0,ACTIVE,CONSTRUCTION,5,5,8,14,5,11
-IA-151b,IA-151b,rocky,normal,normal,high,357,-99,0,1916,-22,0,8737,223,0,1614,56,0,784,10,246,ACTIVE,ELECTRONICS,19,5,8,14,5,11
-IA-151c,IA-151c,rocky,normal,low,low,123,-35,0,2648,-30,0,6608,-10,0,1985,42,0,48,-2,0,ACTIVE,MANUFACTURING,14,5,8,14,5,11
-IA-151d,IA-151d,rocky,normal,low,normal,427,-5,0,1685,4,0,4617,-8,0,2493,-1,0,1,0,0,ACTIVE,CHEMISTRY,14,5,8,14,5,11
-IA-151e,IA-151e,gaseous,normal,low,normal,1731,-1,0,1086,-5,0,2439,-9,0,874,-5,0,1,0,0,ACTIVE,METALLURGY,6,5,8,14,5,11
-IA-158a,IA-158a,rocky,normal,low,low,2945,-44,0,803,34,0,2269,-6,5,1539,16,0,1,0,0,ACTIVE,CONSTRUCTION,9,6,9,15,4,10
-IA-158b,IA-158b,rocky,normal,low,high,621,-37,0,6944,-105,0,7523,539,0,2207,57,0,166,7,0,ACTIVE,MANUFACTURING,22,6,9,15,4,10
-IA-158c,IA-158c,rocky,normal,low,high,1185,111,0,3599,173,0,3131,23,0,1585,-73,0,95,1,0,ACTIVE,CHEMISTRY,10,6,9,15,4,10
-IA-158d,IA-158d,rocky,normal,low,normal,17132,-120,508,1172,5,0,1,0,0,0,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,24,6,9,15,4,10
-IA-158e,IA-158e,gaseous,normal,low,normal,52,-7,0,1685,-25,0,8299,-36,0,2072,15,0,1270,12,0,ACTIVE,ELECTRONICS,19,6,9,15,4,10
+IA-151b,IA-151b,rocky,normal,normal,high,281,-76,0,1892,-24,0,8890,153,0,1670,56,0,820,36,236,ACTIVE,ELECTRONICS,20,5,8,14,5,11
+IA-151c,IA-151c,rocky,normal,low,low,96,-27,0,2627,-21,0,6598,-10,0,2025,40,0,47,-1,0,ACTIVE,MANUFACTURING,14,5,8,14,5,11
+IA-151d,IA-151d,rocky,normal,low,normal,423,-4,0,1679,-6,0,4610,-7,0,2486,-7,0,1,0,0,ACTIVE,CHEMISTRY,14,5,8,14,5,11
+IA-151e,IA-151e,gaseous,normal,low,normal,1733,2,0,1082,-4,0,2434,-5,0,869,-5,0,1,0,0,ACTIVE,METALLURGY,6,5,8,14,5,11
+IA-158a,IA-158a,rocky,normal,low,low,2899,-46,0,837,34,0,2382,113,46,1554,15,0,1,0,0,ACTIVE,CONSTRUCTION,9,6,9,15,4,10
+IA-158b,IA-158b,rocky,normal,low,high,509,-112,0,6844,-100,0,7920,397,0,2270,63,0,169,3,0,ACTIVE,MANUFACTURING,22,6,9,15,4,10
+IA-158c,IA-158c,rocky,normal,low,high,1283,98,0,3798,199,0,3155,24,0,1523,-62,0,95,0,0,ACTIVE,CHEMISTRY,10,6,9,15,4,10
+IA-158d,IA-158d,rocky,normal,low,normal,16811,-121,48,1182,10,0,1,0,0,0,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,24,6,9,15,4,10
+IA-158e,IA-158e,gaseous,normal,low,normal,50,-2,0,1662,-23,0,8268,-31,0,2021,-51,0,1282,12,0,ACTIVE,ELECTRONICS,19,6,9,15,4,10
 JY-136a,JY-136a,rocky,normal,high,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
 JY-136b,JY-136b,rocky,normal,high,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
 JY-136c,JY-136c,rocky,normal,low,low,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
@@ -310,7 +310,7 @@ JY-313a,JY-313a,rocky,normal,high,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-
 JY-313b,JY-313b,rocky,normal,high,low,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
 JY-313c,JY-313c,rocky,normal,normal,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
 JY-313d,JY-313d,rocky,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
-JY-313e,JY-313e,rocky,normal,low,normal,122,-25,0,11,-2,0,462,-39,49,6,-1,113,0,0,40,NONE,,1,-1,-1,-1,-1,-1
+JY-313e,JY-313e,rocky,normal,low,normal,99,-23,0,9,-2,0,425,-37,88,6,0,114,0,0,40,ACTIVE,ELECTRONICS,1,-1,-1,-1,-1,-1
 JY-313f,JY-313f,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
 JY-327a,JY-327a,rocky,normal,high,low,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
 JY-327b,JY-327b,rocky,normal,high,low,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
@@ -336,16 +336,16 @@ JY-457d,JY-457d,rocky,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1
 JY-457e,JY-457e,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
 JY-457f,JY-457f,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
 JY-457g,JY-457g,gaseous,high,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
-LB-599a,LB-599a,rocky,normal,low,low,10029,-42,0,867,-41,0,1,0,0,0,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,11,11,9,17,3,3
+LB-599a,LB-599a,rocky,normal,low,low,9970,-59,0,824,-43,0,1,0,0,0,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,11,11,9,17,3,3
 LB-599b,LB-599b,rocky,normal,low,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,9,17,3,3
 LB-599c,LB-599c,rocky,normal,low,low,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,9,17,3,3
 LB-599d,LB-599d,rocky,normal,low,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,9,17,3,3
-LB-599e,LB-599e,gaseous,normal,low,normal,130,-32,0,2,0,0,1,0,0,0,0,0,0,0,0,ON_STRIKE,,0,11,9,17,3,3
-LB-599f,LB-599f,gaseous,high,low,normal,1978,-23,0,515,16,0,1,0,0,0,0,0,0,0,0,ACTIVE,FUEL_REFINING,3,11,9,17,3,3
-LB-599g,LB-599g,gaseous,high,low,normal,9140,-233,0,920,-54,0,1,0,0,1,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,12,11,9,17,3,3
+LB-599e,LB-599e,gaseous,normal,low,normal,104,-26,0,2,0,0,1,0,0,0,0,0,0,0,0,ON_STRIKE,,0,11,9,17,3,3
+LB-599f,LB-599f,gaseous,high,low,normal,1956,-22,0,524,9,0,1,0,0,0,0,0,0,0,0,ACTIVE,,2,11,9,17,3,3
+LB-599g,LB-599g,gaseous,high,low,normal,8845,-295,0,874,-46,0,1,0,0,1,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,11,11,9,17,3,3
 LB-599h,LB-599h,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,9,17,3,3
-LG-093a,LG-093a,rocky,low,low,low,10565,-187,0,318,1,0,1,0,0,0,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,11,9,15,21,5,11
-LG-093b,LG-093b,rocky,normal,normal,high,2168,0,0,18,-5,0,1,0,0,0,0,0,0,0,0,ACTIVE,METALLURGY,2,9,15,21,5,11
+LG-093a,LG-093a,rocky,low,low,low,10410,-155,0,356,38,0,1,0,0,0,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,11,9,15,21,5,11
+LG-093b,LG-093b,rocky,normal,normal,high,2168,0,0,11,-3,0,1,0,0,0,0,0,0,0,0,ACTIVE,METALLURGY,2,9,15,21,5,11
 LG-093c,LG-093c,rocky,normal,low,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,9,15,21,5,11
 LG-093d,LG-093d,rocky,normal,low,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,9,15,21,5,11
 LG-430a,LG-430a,rocky,normal,high,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,8,14,20,4,10
@@ -396,25 +396,25 @@ LZ-813c,LZ-813c,rocky,normal,high,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,
 LZ-813d,LZ-813d,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
 LZ-813e,LZ-813e,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
 OF-208a,OF-208a,rocky,normal,high,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,13,20,3,7
-OF-208b,OF-208b,rocky,normal,high,normal,26778,-91,0,2,0,0,1,0,0,0,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,20,11,13,20,3,7
+OF-208b,OF-208b,rocky,normal,high,normal,26778,0,0,2,0,0,1,0,0,0,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,20,11,13,20,3,7
 OF-208c,OF-208c,rocky,normal,normal,high,1308,0,0,2,0,0,1,0,0,0,0,0,0,0,0,ACTIVE,,1,11,13,20,3,7
-OF-208d,OF-208d,rocky,normal,normal,high,10698,42,0,6773,-16,0,1,0,0,0,0,0,0,0,0,ACTIVE,AGRICULTURE,14,11,13,20,3,7
+OF-208d,OF-208d,rocky,normal,normal,high,10777,79,0,6762,-11,0,1,0,0,0,0,0,0,0,0,ACTIVE,AGRICULTURE,14,11,13,20,3,7
 OF-208e,OF-208e,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,13,20,3,7
 OF-208f,OF-208f,gaseous,high,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,13,20,3,7
 OF-208g,OF-208g,gaseous,high,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,13,20,3,7
-OF-375a,OF-375a,rocky,normal,high,low,2055,308,263,512,82,0,1,0,0,1,0,0,0,0,0,ACTIVE,METALLURGY,3,11,11,19,3,5
-OF-375b,Berthier,rocky,normal,normal,normal,138820,3249,0,24909,146,0,5471,182,0,1688,36,0,1,0,0,ACTIVE,METALLURGY,206,11,11,19,3,5
-OF-375c,Adalina,rocky,normal,normal,low,47897,404,0,25906,513,0,18139,164,0,4059,117,0,1,0,0,ACTIVE,CONSTRUCTION,118,11,11,19,3,5
-OF-375d,OF-375d,rocky,normal,low,high,2630,257,0,890,38,0,1,0,0,0,0,0,0,0,0,NONE,,4,11,11,19,3,5
+OF-375a,OF-375a,rocky,normal,high,low,2403,348,0,544,32,0,1,0,0,1,0,0,0,0,0,ACTIVE,METALLURGY,3,11,11,19,3,5
+OF-375b,Berthier,rocky,normal,normal,normal,140649,1629,0,25216,307,0,5679,208,0,1726,38,0,1,0,0,ACTIVE,METALLURGY,209,11,11,19,3,5
+OF-375c,Adalina,rocky,normal,normal,low,48745,648,0,26430,524,0,18310,171,0,4174,115,0,1,0,0,ACTIVE,CONSTRUCTION,118,11,11,19,3,5
+OF-375d,OF-375d,rocky,normal,low,high,3849,1019,270,938,48,0,1,0,0,0,0,0,0,0,0,ACTIVE,METALLURGY,4,11,11,19,3,5
 OF-375e,OF-375e,rocky,normal,low,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,11,19,3,5
 OF-375f,OF-375f,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,11,19,3,5
 OF-375g,OF-375g,gaseous,high,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,11,19,3,5
 OF-443a,OF-443a,rocky,normal,high,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,12,12,20,4,6
-OF-443b,"Nova Kyushu",rocky,normal,normal,low,18134,890,0,26624,5,0,6689,205,0,1396,46,0,48,2,0,ACTIVE,MANUFACTURING,50,12,12,20,4,6
+OF-443b,"Nova Kyushu",rocky,normal,normal,low,19227,893,0,26663,39,0,6830,141,0,1441,45,0,50,2,0,ACTIVE,MANUFACTURING,50,12,12,20,4,6
 OF-443c,OF-443c,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,12,12,20,4,6
 OF-443d,OF-443d,gaseous,high,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,12,12,20,4,6
 OF-586a,OF-586a,rocky,normal,high,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,13,14,22,5,8
-OF-586b,Akkala,rocky,normal,normal,normal,11454,-566,0,1050,-93,0,35,0,5,1,0,0,1,0,0,ACTIVE,RESOURCE_EXTRACTION,10,13,14,22,5,8
+OF-586b,Akkala,rocky,normal,normal,normal,11100,-354,0,1047,-3,0,37,2,5,1,0,0,1,0,0,ACTIVE,RESOURCE_EXTRACTION,10,13,14,22,5,8
 OF-586c,OF-586c,rocky,low,low,low,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,13,14,22,5,8
 OF-586d,OF-586d,rocky,normal,low,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,13,14,22,5,8
 OF-586e,OF-586e,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,13,14,22,5,8
@@ -423,17 +423,17 @@ OF-935a,OF-935a,rocky,normal,high,high,615,-1,14,79,0,0,1,0,0,0,0,0,0,0,0,NONE,,
 OF-935b,OF-935b,rocky,normal,normal,high,2,0,0,2,0,0,1,0,0,0,0,0,0,0,0,NONE,,0,13,13,21,5,7
 OF-935c,OF-935c,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,13,13,21,5,7
 OF-935d,OF-935d,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,13,13,21,5,7
-OZ-189a,Mayer,rocky,normal,high,normal,64767,-533,0,4339,184,0,146,18,52,1,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,76,10,10,18,2,4
+OZ-189a,Mayer,rocky,normal,high,normal,64062,-505,0,4449,110,0,171,25,34,1,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,77,10,10,18,2,4
 OZ-189b,OZ-189b,rocky,normal,high,high,1076,0,0,2,0,0,1,0,0,0,0,0,0,0,0,ON_STRIKE,,1,10,10,18,2,4
-OZ-189c,Curie,rocky,normal,normal,low,47551,4057,0,131068,10758,3405,24688,1098,0,996,78,0,2,1,0,ACTIVE,CHEMISTRY,179,10,10,18,2,4
+OZ-189c,Curie,rocky,normal,normal,low,47340,-811,0,130827,-241,0,24423,-265,0,974,-22,0,1,-1,0,ACTIVE,CHEMISTRY,179,10,10,18,2,4
 OZ-189d,OZ-189d,rocky,normal,low,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,10,10,18,2,4
 OZ-189e,OZ-189e,gaseous,high,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,10,10,18,2,4
 OZ-189f,OZ-189f,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,10,10,18,2,4
 OZ-189g,OZ-189g,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,10,10,18,2,4
 PD-175a,PD-175a,rocky,normal,high,low,1016,0,0,16,-4,0,1,0,0,0,0,0,0,0,0,ON_STRIKE,,1,10,13,19,2,8
-PD-175b,PD-175b,rocky,normal,normal,high,13374,-375,0,5767,278,0,5879,35,0,2320,64,0,1,0,0,ACTIVE,CONSTRUCTION,32,10,13,19,2,8
-PD-175c,PD-175c,rocky,normal,low,normal,231,-60,0,353,-53,0,7137,412,0,1366,51,0,777,11,0,ACTIVE,ELECTRONICS,13,10,13,19,2,8
-PD-175d,PD-175d,gaseous,normal,low,normal,8375,-542,0,7,-2,0,1,0,0,0,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,9,10,13,19,2,8
+PD-175b,PD-175b,rocky,normal,normal,high,13390,16,0,6274,507,0,5923,44,0,2383,63,0,1,0,0,ACTIVE,CONSTRUCTION,33,10,13,19,2,8
+PD-175c,PD-175c,rocky,normal,low,normal,183,-48,0,303,-50,0,7598,461,0,1420,54,0,788,11,0,ACTIVE,ELECTRONICS,13,10,13,19,2,8
+PD-175d,PD-175d,gaseous,normal,low,normal,8134,-41,0,47,40,0,1,0,0,0,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,9,10,13,19,2,8
 PD-175e,PD-175e,gaseous,high,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,10,13,19,2,8
 PD-175f,PD-175f,gaseous,high,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,10,13,19,2,8
 PD-175g,PD-175g,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,10,13,19,2,8
@@ -441,7 +441,7 @@ PD-518a,PD-518a,rocky,normal,high,low,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,1
 PD-518b,PD-518b,rocky,normal,normal,high,2299,144,0,2,0,0,1,0,0,0,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,2,11,14,20,3,9
 PD-518c,PD-518c,rocky,normal,low,low,2393,21,0,5314,-10,0,2452,5,0,1,0,0,0,0,0,ACTIVE,CHEMISTRY,8,11,14,20,3,9
 PD-518d,PD-518d,rocky,normal,low,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,14,20,3,9
-PD-518e,PD-518e,rocky,normal,low,normal,210,-9,0,1,0,0,4433,143,0,809,28,0,527,7,0,ACTIVE,ELECTRONICS,7,11,14,20,3,9
+PD-518e,PD-518e,rocky,normal,low,normal,168,-42,0,1,0,0,4618,185,0,832,23,0,533,6,0,ACTIVE,ELECTRONICS,7,11,14,20,3,9
 PD-518f,PD-518f,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,14,20,3,9
 PD-518g,PD-518g,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,14,20,3,9
 PD-518h,PD-518h,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,14,20,3,9
@@ -454,18 +454,18 @@ PD-718f,PD-718f,gaseous,high,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,9,
 PD-754a,PD-754a,rocky,normal,high,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,14,20,3,9
 PD-754b,PD-754b,rocky,normal,high,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,14,20,3,9
 PD-754c,PD-754c,rocky,normal,high,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,14,20,3,9
-PD-754d,Ashland,rocky,normal,normal,normal,111359,-409,0,2852,-46,0,1,0,0,0,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,82,11,14,20,3,9
+PD-754d,Ashland,rocky,normal,normal,normal,111565,-394,0,2790,-62,0,1,0,0,0,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,84,11,14,20,3,9
 PD-754e,PD-754e,rocky,normal,low,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,14,20,3,9
 PD-754f,PD-754f,gaseous,normal,low,normal,0,0,0,2,0,0,1,0,0,0,0,0,0,0,0,NONE,,0,11,14,20,3,9
 PD-754g,PD-754g,gaseous,high,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,14,20,3,9
 PD-754h,PD-754h,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,11,14,20,3,9
-SB-838a,"Mizuho Star",rocky,normal,low,normal,46821,-611,0,12712,545,0,624,-6,0,1,0,0,0,0,0,ACTIVE,FOOD_INDUSTRIES,58,7,12,18,1,7
-SB-838b,"Mikazuki Star",rocky,normal,low,high,46213,-576,0,23404,500,0,125,-42,0,1,-1,0,0,0,0,ACTIVE,AGRICULTURE,46,7,12,18,1,7
-SB-838c,"Kazehana Star",rocky,normal,low,high,4899,456,0,3248,818,260,208,18,0,1,0,0,0,0,0,ACTIVE,MANUFACTURING,7,7,12,18,1,7
-SE-648a,SE-648a,rocky,normal,low,normal,23522,-79,0,744,-50,0,1,0,0,1,0,0,0,0,0,ACTIVE,METALLURGY,24,4,10,16,4,10
-SE-648b,SE-648b,rocky,normal,low,normal,9969,-133,0,3445,15,0,3573,20,0,981,31,0,1,0,0,ACTIVE,CHEMISTRY,19,4,10,16,4,10
-SE-648c,SE-648c,rocky,normal,low,high,42143,-236,0,1292,70,0,693,115,0,1,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,50,4,10,16,4,10
-SE-648d,SE-648d,gaseous,normal,low,normal,0,0,0,1,0,0,124,-42,0,29,-14,0,1,0,0,ON_STRIKE,,0,4,10,16,4,10
+SB-838a,"Mizuho Star",rocky,normal,low,normal,46228,-593,259,13246,534,0,699,75,0,1,0,0,0,0,0,NONE,,58,7,12,18,1,7
+SB-838b,"Mikazuki Star",rocky,normal,low,high,45839,-574,0,23918,514,0,94,-31,0,1,0,0,0,0,0,ACTIVE,AGRICULTURE,47,7,12,18,1,7
+SB-838c,"Kazehana Star",rocky,normal,low,high,4983,-116,0,4024,776,72,179,-29,0,1,0,0,0,0,0,ACTIVE,MANUFACTURING,7,7,12,18,1,7
+SE-648a,SE-648a,rocky,normal,low,normal,23237,-85,0,712,-32,0,1,0,0,1,0,0,0,0,0,ACTIVE,METALLURGY,23,4,10,16,4,10
+SE-648b,SE-648b,rocky,normal,low,normal,10201,-168,0,3561,116,0,3595,22,0,1011,30,0,1,0,0,ACTIVE,CHEMISTRY,20,4,10,16,4,10
+SE-648c,SE-648c,rocky,normal,low,high,41692,-251,0,1381,89,0,706,13,0,1,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,49,4,10,16,4,10
+SE-648d,SE-648d,gaseous,normal,low,normal,0,0,0,1,0,0,93,-31,0,19,-10,0,1,0,0,ON_STRIKE,,0,4,10,16,4,10
 SE-648e,SE-648e,gaseous,high,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,4,10,16,4,10
 SE-751a,SE-751a,rocky,normal,low,low,2,0,0,1,0,0,994,-134,0,248,-66,41,1,0,0,ON_STRIKE,,2,5,11,17,5,11
 SE-751b,SE-751b,rocky,normal,low,normal,1,0,0,377,-5,0,1455,11,31,86,0,0,1,0,0,ACTIVE,,4,5,11,17,5,11
@@ -473,7 +473,7 @@ SE-866a,SE-866a,rocky,normal,high,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,5,9
 SE-866b,SE-866b,rocky,normal,high,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,5,9,15,5,11
 SE-866c,SE-866c,rocky,normal,high,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,5,9,15,5,11
 SE-866d,SE-866d,rocky,normal,low,low,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,5,9,15,5,11
-SE-866e,SE-866e,rocky,normal,low,normal,5811,601,0,3066,66,0,478,-15,0,189,-5,0,44,-2,0,ACTIVE,MANUFACTURING,9,5,9,15,5,11
+SE-866e,SE-866e,rocky,normal,low,normal,6301,490,0,3140,74,0,474,-4,0,190,1,0,45,1,0,ACTIVE,MANUFACTURING,9,5,9,15,5,11
 SE-866f,SE-866f,gaseous,high,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,5,9,15,5,11
 UB-282a,Florinia,rocky,normal,high,high,893,0,0,2,0,0,1,0,0,0,0,0,0,0,0,NONE,,1,5,11,17,3,9
 UB-282b,UB-282b,rocky,normal,high,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,5,11,17,3,9
@@ -489,7 +489,7 @@ UB-402a,UB-402a,rocky,normal,high,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,7,1
 UB-402b,UB-402b,rocky,normal,high,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,7,10,16,3,9
 UB-402c,UB-402c,rocky,normal,normal,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,7,10,16,3,9
 UB-402d,UB-402d,rocky,normal,normal,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,7,10,16,3,9
-UB-402e,Alyazkcalb,rocky,normal,normal,low,13568,-275,0,30979,-441,0,3307,-692,0,5,-3,0,0,0,0,ACTIVE,CHEMISTRY,35,7,10,16,3,9
+UB-402e,Alyazkcalb,rocky,normal,normal,low,13490,-278,0,30513,-466,0,2907,-400,0,3,-2,0,0,0,0,ACTIVE,CHEMISTRY,36,7,10,16,3,9
 UB-402f,UB-402f,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,7,10,16,3,9
 UB-402g,UB-402g,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,7,10,16,3,9
 UB-402h,UB-402h,gaseous,high,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,7,10,16,3,9
@@ -500,16 +500,16 @@ UB-557b,UB-557b,rocky,normal,normal,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,7
 UB-557c,UB-557c,rocky,normal,low,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,7,12,18,3,9
 UB-557d,UB-557d,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,7,12,18,3,9
 UB-557e,UB-557e,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,7,12,18,3,9
-UB-808a,UB-808a,rocky,normal,low,low,9725,0,0,2,0,0,1,0,0,0,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,10,8,11,17,4,10
-UB-808b,UB-808b,rocky,normal,low,normal,766,-9,65,441,0,0,1,0,0,0,0,0,0,0,0,ACTIVE,AGRICULTURE,1,8,11,17,4,10
-UB-808c,UB-808c,rocky,normal,low,low,876,-11,0,434,11,0,1,0,0,0,0,0,0,0,0,ACTIVE,AGRICULTURE,1,8,11,17,4,10
-UB-808d,UB-808d,rocky,normal,low,normal,876,-10,0,438,3,0,1,0,0,0,0,0,0,0,0,ACTIVE,AGRICULTURE,1,8,11,17,4,10
-UB-808e,UB-808e,rocky,normal,low,low,884,-9,0,443,-19,0,1,0,0,1,0,0,1,0,0,ACTIVE,AGRICULTURE,1,8,11,17,4,10
-UB-808f,UB-808f,gaseous,high,low,normal,8,-2,0,12,-3,0,1,0,0,0,0,0,0,0,0,ON_STRIKE,,1,8,11,17,4,10
+UB-808a,UB-808a,rocky,normal,low,low,9725,0,0,2,0,0,1,0,0,0,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,9,8,11,17,4,10
+UB-808b,UB-808b,rocky,normal,low,normal,758,-8,74,440,-1,0,1,0,0,0,0,0,0,0,0,ACTIVE,,1,8,11,17,4,10
+UB-808c,UB-808c,rocky,normal,low,low,865,-11,0,443,9,0,1,0,0,0,0,0,0,0,0,ACTIVE,AGRICULTURE,1,8,11,17,4,10
+UB-808d,UB-808d,rocky,normal,low,normal,866,-10,0,440,2,0,1,0,0,0,0,0,0,0,0,ACTIVE,AGRICULTURE,1,8,11,17,4,10
+UB-808e,UB-808e,rocky,normal,low,low,875,-9,0,432,-11,0,1,0,0,1,0,0,1,0,0,ACTIVE,,1,8,11,17,4,10
+UB-808f,UB-808f,gaseous,high,low,normal,6,-2,0,9,-3,0,1,0,0,0,0,0,0,0,0,ON_STRIKE,,1,8,11,17,4,10
 UB-808g,UB-808g,gaseous,high,low,normal,6,-2,0,9,-3,0,1,0,0,0,0,0,0,0,0,ON_STRIKE,,1,8,11,17,4,10
 UB-860a,UB-860a,rocky,normal,high,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,6,11,17,2,8
 UB-860b,UB-860b,rocky,normal,high,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,6,11,17,2,8
-UB-860c,UB-860c,rocky,normal,high,high,12667,-439,0,2,0,0,1,0,0,1,0,0,0,0,0,ACTIVE,,14,6,11,17,2,8
+UB-860c,UB-860c,rocky,normal,high,high,12305,-362,0,2,0,0,1,0,0,1,0,0,0,0,0,ACTIVE,,14,6,11,17,2,8
 UB-860d,UB-860d,rocky,normal,low,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,6,11,17,2,8
 UB-860e,UB-860e,rocky,normal,low,normal,1228,0,0,2,0,0,1,0,0,0,0,0,0,0,0,ACTIVE,FOOD_INDUSTRIES,1,6,11,17,2,8
 UB-860f,UB-860f,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,6,11,17,2,8
@@ -561,47 +561,47 @@ UI-986e,UI-986e,rocky,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1
 UI-986f,UI-986f,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
 UI-986g,UI-986g,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
 UI-986h,UI-986h,gaseous,high,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1
-VH-043a,Phantasm,rocky,normal,low,normal,53598,3309,0,1396,202,0,8,3,0,1,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,43,9,13,20,1,7
+VH-043a,Phantasm,rocky,normal,low,normal,53549,-49,0,1157,-239,0,6,-2,0,1,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,43,9,13,20,1,7
 VH-043b,VH-043b,rocky,normal,low,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,9,13,20,1,7
-VH-043c,Nobelion,rocky,normal,low,high,18099,-325,0,33944,-76,0,17841,401,0,2,-1,0,1,0,0,ACTIVE,CHEMISTRY,60,9,13,20,1,7
+VH-043c,Nobelion,rocky,normal,low,high,18302,203,0,34242,298,0,18261,420,0,1,-1,0,1,0,0,ACTIVE,CHEMISTRY,61,9,13,20,1,7
 VH-043d,VH-043d,gaseous,normal,low,normal,8980,-187,0,4276,54,0,2341,28,0,1,0,0,0,0,0,ACTIVE,CONSTRUCTION,16,9,13,20,1,7
-VH-043e,VH-043e,gaseous,normal,low,normal,24360,-356,0,270,36,0,1,0,0,0,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,19,9,13,20,1,7
+VH-043e,VH-043e,gaseous,normal,low,normal,24178,-182,0,288,18,0,1,0,0,0,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,19,9,13,20,1,7
 VH-043f,VH-043f,gaseous,high,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,9,13,20,1,7
 VH-043g,VH-043g,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,9,13,20,1,7
-VH-192a,VH-192a,rocky,normal,high,normal,321,-100,0,1243,130,0,8772,-93,0,1123,19,0,532,25,0,ACTIVE,ELECTRONICS,15,9,13,20,1,7
-VH-192b,VH-192b,rocky,normal,high,low,118,-22,0,596,-11,0,2658,7,0,11,-5,0,1,0,0,ACTIVE,,4,9,13,20,1,7
-VH-192c,VH-192c,rocky,normal,normal,high,27240,1234,0,20580,70,0,123,-13,0,1,0,0,0,0,0,ACTIVE,METALLURGY,46,9,13,20,1,7
-VH-192d,VH-192d,rocky,normal,normal,high,814,-144,0,2632,48,0,14164,289,0,2958,136,0,1557,33,0,ACTIVE,ELECTRONICS,29,9,13,20,1,7
+VH-192a,VH-192a,rocky,normal,high,normal,240,-81,0,1331,88,0,8916,144,0,1130,7,0,557,25,0,ACTIVE,ELECTRONICS,16,9,13,20,1,7
+VH-192b,VH-192b,rocky,normal,high,low,93,-25,0,581,-15,0,2665,7,0,7,-4,0,1,0,0,ACTIVE,ELECTRONICS,4,9,13,20,1,7
+VH-192c,VH-192c,rocky,normal,normal,high,28806,1366,0,20711,131,0,103,-20,0,1,0,0,0,0,0,ACTIVE,METALLURGY,47,9,13,20,1,7
+VH-192d,VH-192d,rocky,normal,normal,high,816,-198,0,2613,-19,0,14703,539,0,3262,304,0,1640,83,23,ACTIVE,ELECTRONICS,29,9,13,20,1,7
 VH-192e,VH-192e,gaseous,high,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,9,13,20,1,7
-VH-241a,VH-241a,rocky,normal,low,low,5342,451,0,2351,271,0,82,21,0,0,0,0,0,0,0,ACTIVE,MANUFACTURING,4,10,13,21,2,7
-VH-241b,VH-241b,rocky,normal,low,high,2513,-32,0,1056,32,0,1,0,0,0,0,0,0,0,0,ACTIVE,FUEL_REFINING,3,10,13,21,2,7
-VH-241c,VH-241c,rocky,normal,low,high,2,0,0,224,-2,4,288,-16,156,1,0,0,0,0,0,ACTIVE,,1,10,13,21,2,7
+VH-241a,VH-241a,rocky,normal,low,low,5491,149,0,2414,63,0,78,-4,0,1,1,0,0,0,0,ACTIVE,MANUFACTURING,4,10,13,21,2,7
+VH-241b,VH-241b,rocky,normal,low,high,2870,357,0,965,-91,0,1,0,0,0,0,0,0,0,0,ACTIVE,FUEL_REFINING,3,10,13,21,2,7
+VH-241c,VH-241c,rocky,normal,low,high,2,0,0,222,-2,6,279,-9,172,1,0,0,0,0,0,ACTIVE,,1,10,13,21,2,7
 VH-241d,VH-241d,rocky,normal,low,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,10,13,21,2,7
 VH-241e,VH-241e,rocky,normal,low,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,10,13,21,2,7
-VH-331a,Promitor,rocky,normal,normal,normal,766070,-6055,0,68094,77,0,3210,-73,0,130,-6,54,1,0,0,ACTIVE,AGRICULTURE,1294,8,12,19,0,6
-VH-331b,"Dreamerr Prime",rocky,normal,low,high,11520,-234,0,8613,66,0,19481,984,0,4605,186,0,1329,36,0,ACTIVE,ELECTRONICS,63,8,12,19,0,6
-VH-331c,Beanironia,rocky,normal,low,high,33041,2557,0,12914,1647,958,9119,157,158,974,153,0,1,0,0,ACTIVE,CONSTRUCTION,69,8,12,19,0,6
-VH-331d,"Helion Prime",rocky,normal,low,normal,47127,-537,0,117843,-282,0,53000,-372,0,3225,-8,0,1,0,0,ACTIVE,CHEMISTRY,210,8,12,19,0,6
-VH-331e,Shiptronia,rocky,normal,low,high,21575,-505,0,15547,-77,0,4561,139,0,710,-5,0,1,0,0,ACTIVE,MANUFACTURING,44,8,12,19,0,6
-VH-331f,Odysseus,gaseous,normal,low,normal,63461,-371,0,2883,18,0,79,0,0,1,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,73,8,12,19,0,6
-VH-331g,Avalon,rocky,normal,normal,normal,327546,-3447,0,66601,428,0,12608,107,0,75,5,0,1,0,0,ACTIVE,FOOD_INDUSTRIES,415,8,12,19,0,6
-VH-331h,Hypoxia,gaseous,high,low,normal,282,-81,0,14,8,89,1697,215,143,319,18,0,264,28,24,ACTIVE,ELECTRONICS,4,8,12,19,0,6
-VH-331i,Hydron,gaseous,normal,low,normal,53377,322,2125,939,-46,0,1,0,0,0,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,69,8,12,19,0,6
-VH-331j,VH-331j,rocky,normal,low,normal,7985,0,0,2,0,0,1,0,0,0,0,0,0,0,0,ACTIVE,,8,8,12,19,0,6
+VH-331a,Promitor,rocky,normal,normal,normal,811037,48367,0,72957,4863,0,3450,240,0,137,7,60,1,0,0,ACTIVE,AGRICULTURE,1266,8,12,19,0,6
+VH-331b,"Dreamerr Prime",rocky,normal,low,high,11292,-228,0,8683,70,0,19532,51,0,4786,181,0,1366,37,0,ACTIVE,ELECTRONICS,63,8,12,19,0,6
+VH-331c,Beanironia,rocky,normal,low,high,34419,1178,0,14598,1684,0,9331,212,281,1106,132,0,1,0,0,ACTIVE,CONSTRUCTION,68,8,12,19,0,6
+VH-331d,"Helion Prime",rocky,normal,low,normal,48960,1033,0,121909,4066,0,53986,986,0,3275,50,0,3,2,0,ACTIVE,CHEMISTRY,211,8,12,19,0,6
+VH-331e,Shiptronia,rocky,normal,low,high,21311,-264,0,15604,57,0,4530,-31,0,687,-23,0,1,0,0,ACTIVE,MANUFACTURING,46,8,12,19,0,6
+VH-331f,Odysseus,gaseous,normal,low,normal,63085,-376,0,2911,28,0,78,-1,0,1,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,72,8,12,19,0,6
+VH-331g,Avalon,rocky,normal,normal,normal,335935,8389,0,68809,2208,0,13080,472,0,92,17,0,1,0,0,ACTIVE,FOOD_INDUSTRIES,415,8,12,19,0,6
+VH-331h,Hypoxia,gaseous,high,low,normal,219,-63,0,23,9,81,2050,353,0,341,22,0,293,29,0,ACTIVE,ELECTRONICS,4,8,12,19,0,6
+VH-331i,Hydron,gaseous,normal,low,normal,65637,11860,3383,1267,328,0,5,4,0,0,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,72,8,12,19,0,6
+VH-331j,VH-331j,rocky,normal,low,normal,7985,0,0,2,0,0,1,0,0,0,0,0,0,0,0,ACTIVE,FOOD_INDUSTRIES,7,8,12,19,0,6
 VH-503a,VH-503a,rocky,normal,high,normal,1581,-62,0,4835,-506,0,334,-27,0,1,0,0,0,0,0,ACTIVE,CHEMISTRY,6,10,12,20,2,6
 VH-503b,VH-503b,rocky,normal,low,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,10,12,20,2,6
-VH-503c,VH-503c,rocky,normal,low,normal,6310,-64,0,18617,-71,0,7206,63,0,274,1,0,1,0,0,ACTIVE,CHEMISTRY,30,10,12,20,2,6
+VH-503c,VH-503c,rocky,normal,low,normal,6341,31,0,18548,-69,0,7252,46,0,274,0,0,1,0,0,ACTIVE,CHEMISTRY,30,10,12,20,2,6
 VH-503d,VH-503d,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,10,12,20,2,6
 VH-503e,VH-503e,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,10,12,20,2,6
-VH-778a,VH-778a,rocky,normal,high,normal,5269,74,0,1513,43,0,177,-5,0,44,1,0,1,0,0,ACTIVE,METALLURGY,8,9,11,19,1,5
-VH-778b,Shesmu,rocky,normal,normal,low,43477,-502,0,15251,210,0,52,-17,0,1,0,0,0,0,0,ACTIVE,FUEL_REFINING,49,9,11,19,1,5
-VH-778c,Kinngait,rocky,normal,low,normal,36873,1494,1061,8202,847,325,644,-11,0,1,0,0,0,0,0,ACTIVE,FOOD_INDUSTRIES,45,9,11,19,1,5
-VH-778d,VH-778d,gaseous,normal,low,normal,26,-6,0,7,-2,0,1,0,0,0,0,0,0,0,0,ON_STRIKE,,0,9,11,19,1,5
-VH-778e,VH-778e,gaseous,normal,low,normal,2113,-202,0,750,-76,0,1,0,0,0,0,0,0,0,0,ACTIVE,,2,9,11,19,1,5
+VH-778a,VH-778a,rocky,normal,high,normal,5218,-51,0,1468,-45,0,156,-21,0,41,-3,0,1,0,0,ACTIVE,METALLURGY,7,9,11,19,1,5
+VH-778b,Shesmu,rocky,normal,normal,low,42994,-483,0,15359,108,0,39,-13,0,1,0,0,0,0,0,ACTIVE,FUEL_REFINING,49,9,11,19,1,5
+VH-778c,Kinngait,rocky,normal,low,normal,37914,841,0,8782,580,0,606,-38,0,1,0,0,0,0,0,ACTIVE,FOOD_INDUSTRIES,47,9,11,19,1,5
+VH-778d,VH-778d,gaseous,normal,low,normal,21,-5,0,5,-2,0,1,0,0,0,0,0,0,0,0,ON_STRIKE,,0,9,11,19,1,5
+VH-778e,VH-778e,gaseous,normal,low,normal,1949,-164,0,685,-65,0,1,0,0,0,0,0,0,0,0,ACTIVE,FUEL_REFINING,2,9,11,19,1,5
 VH-778f,VH-778f,gaseous,high,low,normal,3051,0,0,2,0,0,1,0,0,0,0,0,0,0,0,ACTIVE,RESOURCE_EXTRACTION,3,9,11,19,1,5
-VH-874a,VH-874a,rocky,normal,low,low,11743,-206,0,14898,-43,0,11140,117,0,4475,101,0,535,30,0,ACTIVE,MANUFACTURING,44,9,13,20,1,7
-VH-874b,Logica,rocky,normal,low,low,536,-161,0,3004,80,0,17577,476,899,4002,182,0,1270,49,99,ACTIVE,ELECTRONICS,46,9,13,20,1,7
-VH-874c,VH-874c,rocky,normal,low,high,11781,-153,0,25447,-61,0,4362,13,0,127,1,0,1,0,0,ACTIVE,CHEMISTRY,34,9,13,20,1,7
+VH-874a,VH-874a,rocky,normal,low,low,11534,-209,0,14858,-40,0,11258,118,0,4573,98,0,568,33,0,ACTIVE,MANUFACTURING,44,9,13,20,1,7
+VH-874b,Logica,rocky,normal,low,low,451,-85,0,3650,646,0,21499,3922,563,4299,297,0,1343,73,50,ACTIVE,ELECTRONICS,46,9,13,20,1,7
+VH-874c,VH-874c,rocky,normal,low,high,12022,-159,0,25363,-84,0,4538,176,153,133,6,0,1,0,0,ACTIVE,CHEMISTRY,35,9,13,20,1,7
 VH-874d,VH-874d,gaseous,normal,low,normal,4913,-255,0,608,24,0,28,5,57,2,1,19,0,0,0,ACTIVE,,5,9,13,20,1,7
 VH-874e,VH-874e,gaseous,normal,low,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,9,13,20,1,7
 WO-052a,WO-052a,rocky,normal,high,normal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NONE,,0,-1,-1,-1,-1,-1

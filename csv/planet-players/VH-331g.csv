@@ -44,6 +44,7 @@ date,player,companyName,companyCode
 2026-10-11,bakkarbakkar,Bakkar,B1KR
 2026-10-09,Bryce7699,"Bunyip Agricultural Enrichment",BAE
 2026-10-09,TikiBaby,"Balls Holding Corp",BALL
+2026-12-20,Holometrius,"BASE Node Inc",BASE
 2026-10-09,The_Second_Amendment,"BBL Incorporated",BBL
 2026-10-09,BDDFC,BDDCF,BDCF
 2026-10-09,WilhelmL,BoneAsh,BEAH
@@ -96,9 +97,11 @@ date,player,companyName,companyCode
 2026-10-18,ztaylor16,"Darkstar Divisions",DARK
 2026-10-09,NOVAPRIME,DANTE,DAT
 2026-10-09,diancibofang,远行星矿业,DCBF
+2026-12-20,Dzentak,"DravCo Incorporated",DC
 2026-11-08,Handwhale,"Debic Inc",DEB
 2026-10-09,DemonicSlime,"Demonic Productions",DEMP
 2026-10-09,Zigtra,Desrosiers,DESR
+2026-12-20,MaxDime,"Dime Group",DIME
 2026-10-09,Disarray,DisarrayInc,DINC
 2026-11-29,KirbyIsres,"DreamLand Solution",DLS
 2026-10-09,DuskLucifer,Athena,DL
@@ -284,7 +287,6 @@ date,player,companyName,companyCode
 2026-10-09,amonio,plotela,PLOT
 2026-10-09,Dubbe,"Palatine Industries",PLZ
 2026-10-09,Nuko,"Pantheon Interstellar",PNIN
-2026-10-09,nicholasbusiness,Pioneer,PNR
 2026-10-09,clavicusvile,"PROMETHEUS ORE",PORE
 2026-10-09,Amenehtep,"Promitor Prime Agritech",PPA1
 2026-10-09,A4Skyhawk,"Planet Propulsion Limited",PPL
@@ -333,7 +335,6 @@ date,player,companyName,companyCode
 2026-10-09,zmart100,Seminarex,SMNX
 2026-10-09,MirAi1201,三河农业股份有限公司,SNG
 2026-10-09,TacticalBrick,"The Sentinel Collective",SNTL
-2026-10-09,Mub,solarstar,SOSR
 2026-10-09,Matta,"Space Frontier Seller",SPFS
 2026-10-09,Spazmus,SPAZ-TECH,SPT
 2026-10-09,StorymasterQ,SkewFoods,SQF
@@ -345,7 +346,6 @@ date,player,companyName,companyCode
 2026-10-09,SpaceFarerMarc,"The Stephens Corporation",STCP
 2026-10-09,JackdawCanFly,StellarLife,STLI
 2026-10-09,Vahldomne,"Straylight Cooperative",STLT
-2026-10-25,vnc,STINX,STNX
 2026-10-09,golemss,"Space Tomato",STOM
 2026-10-09,LapsedNortonSubscription,"Malarkey Unlimited",STOP
 2026-10-09,Strex,"Strex Industries",STRX
@@ -365,6 +365,7 @@ date,player,companyName,companyCode
 2026-10-09,Akyuu,三角能源科技,TET
 2026-10-09,Tumble_,"Tumble Foods and Crafts",TFAC
 2026-10-09,W.M,泰拉星际集团,TG00
+2026-12-20,,TGBrothers,TGB
 2026-10-09,Toothcrush,"Tooth Inc",THIN
 2026-11-08,Berryasshot,TheCompany,THP
 2026-10-09,ThomasJun,"ThomasJun Eng",TJ
@@ -387,7 +388,6 @@ date,player,companyName,companyCode
 2026-10-09,Naiwenel,Utopia,UTP
 2026-10-09,F1L7H,"Void Expansion Inc",VE
 2026-10-09,lnds,lalaley,VH01
-2026-10-09,Shoudu-Capital,"Victoria Industrial Company",VIC
 2026-10-09,OttO_Purik,voter,VOS
 2026-12-14,vasavi_enterprises,"vasavi enterprises",VSVI
 2026-10-09,Lochness,Vitallity,VTLY

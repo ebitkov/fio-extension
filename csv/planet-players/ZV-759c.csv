@@ -13,7 +13,6 @@ date,player,companyName,companyCode
 2026-10-09,,starcorp,AAAS
 2026-10-09,Zero10,"Arcius Astrafer",AAFE
 2026-10-09,xiaolangjun,"Aetherion Advanced Tech",AATT
-2026-10-25,,abobuscorp,ABOB
 2026-10-09,Meanslicer,"Astral Core Constructions",ACC
 2026-10-09,MyintMo,"Alcus Electronics",ACUS
 2026-10-09,Sataria,"ADB CAD",ADB
@@ -43,6 +42,7 @@ date,player,companyName,companyCode
 2026-10-09,,Assassins,AMS
 2026-10-18,Peaches99,"Andesite Industries",ANDS
 2026-10-09,Airbus_Flyer,"The Andromeda Company",AND
+2026-12-20,,安娜海米姆斯,ANHM
 2026-10-25,Malaysian_I_Am,"ANGKASA SDN BHD",ANKS
 2026-10-18,Liokan,"Antares Steal",ANST
 2026-10-09,LancerCaster,"Aegis Orion II",AO2
@@ -67,7 +67,6 @@ date,player,companyName,companyCode
 2026-10-09,Apholis_Vigenev,"Auroral Space Production Group",ASPG
 2026-10-09,Grimely,"Ares Stellarworks",ASW
 2026-10-09,Vandred,Atlas-Construction,ATCN
-2026-10-09,,"Atlas Corporation",ATCO
 2026-10-09,Ateles,Ateles,ATEL
 2026-10-09,Zocrus,"Atium Systems",ATIS
 2026-11-08,,Atomatic,ATO
@@ -81,7 +80,6 @@ date,player,companyName,companyCode
 2026-10-09,australis,Astrodynamics,A
 2026-10-18,green.hand,abcdd,BABA
 2026-10-09,evayoo,"Burger Bus",BAD
-2026-10-09,Baltha,Balthaczar,BAL
 2026-10-09,,"Based Resource Corporation",BARC
 2026-10-09,Barramiin,"Barra's Projects",BAR
 2026-10-09,Bateman12,Bateman,BAT1
@@ -146,14 +144,17 @@ date,player,companyName,companyCode
 2026-10-09,Delboy844,"Carbon Solutions",CS
 2026-12-14,,Cybertek,CTEK
 2026-10-09,KZ_Kawasaki,"Canadian Tire and Ammo",CTIR
+2026-12-20,,"Darkest dungeon",DADU
 2026-10-09,TitusX,"DarkStar Corp",DART
 2026-12-14,,"Dawa Alloy Works Association",DAWA
 2026-11-23,DrawHyZZe,DRAW-Corp,DAW
 2026-10-09,MONOmah,"True Incorporated",DA
+2026-12-20,,"Debogande Industries",DBGD
 2026-10-09,,debitsuisse,DBS
 2026-10-09,,"DEIMOS CARBON CO",DCC
 2026-10-09,Trimble,"Dnevnoy Dozor Logistics",DDLX
 2026-11-08,,DeepDigger,DDR
+2026-12-20,,"Delphinae Industrial Supply",DEIS
 2026-10-09,demogor,"Demogor Xavier",DEMX
 2026-10-09,,"Deimos Forgeworks",DFW
 2026-10-09,z3no,DarkGuardians,DGDE
@@ -162,6 +163,7 @@ date,player,companyName,companyCode
 2026-10-09,noerls,"Diamond Hands Mining Corp",DHMC
 2026-12-14,,"Deimos Industrial Group",DIGG
 2026-10-09,XMike,"Death Knight",DKNT
+2026-12-20,,"Deimos Foundry Works",DMET
 2026-10-09,,"Dezhnev Metalworks Ltd",DML
 2026-11-08,Deimoselle,"Deimos Metals",DMT
 2026-10-09,DraconisDomini,"Dragon Corp",DNC
@@ -177,7 +179,6 @@ date,player,companyName,companyCode
 2026-10-09,Fero,"STUPID INC",DUMB
 2026-10-09,Conv0lution,"Deimos Union Syndicate",DUS
 2026-10-09,Zaronee,"Delta-V Holdings",DVT
-2026-10-09,,"Dawn Group",DWGP
 2026-12-06,Alex-zhang,星辰冶金科技工程有限公司,E301
 2026-10-09,e66507aa8fc33b4ba13d2c24f0b69845,"E665 Corp",E665
 2026-12-14,EASA,"Earth and Soil Agricture",EASA
@@ -188,12 +189,12 @@ date,player,companyName,companyCode
 2026-10-09,iBowl125,"Elite Metals",ELME
 2026-10-18,Leus,Eleusco,ELSC
 2026-10-09,eminence32,"Eminence Heavy Industries",EM32
+2026-12-20,,EmeraldCrystz,EMCR
 2026-10-09,,"Equilibrium Group",EQBM
 2026-11-23,erm111,Tesfa,ERM
 2026-10-09,Duriath,"Eregion Smiths Coalition",ERSC
 2026-10-09,Dyeus_Phter,"Energetic Solutions",ESOL
 2026-11-08,,HISPANIA,ESP
-2026-10-09,ARandomDrow,EMTCarbon,ETCF
 2026-11-08,,ilannatator,EUWE
 2026-11-08,,PatataCorp,EUW
 2026-10-09,EvoV,EvoV1980,EVOV
@@ -221,6 +222,7 @@ date,player,companyName,companyCode
 2026-10-09,GrimD,"Forge Industries",FRGE
 2026-10-09,Willger,Food'R'Us,FRS
 2026-10-09,Frentic,"Frentic Industries",FRTI
+2026-12-20,,"Final Stance",FST
 2026-10-09,Michionlion,"Feed the Stars",FTS
 2026-10-09,-butterfly-,FeedTheUniverse,FTU
 2026-10-09,fuzzywit,FuzzyWit,FUZ
@@ -248,12 +250,9 @@ date,player,companyName,companyCode
 2026-10-09,Gladi099,"Global Omni",GO
 2026-10-09,Gregimus,"Greg Corp",GRG
 2026-10-09,Grimm931,Grimm-stries,GRMM
-2026-12-14,,getrichqick,GRQ
 2026-10-09,Ais1ing,"Galaxy Smelting Company",GSC
-2026-10-09,,"Agencia Tributaria Gallega",GTA
 2026-10-09,GroovyGuavaGuy,"Guava Inc",GUI
 2026-10-09,Galaxyz1,"Galaxyz Co",GX
-2026-12-06,,HUMANITY,H17
 2026-10-09,d1ff323nt,Hydro4Life,H4L
 2026-10-09,Barabbas,"Haberdashery Inc",HABE
 2026-12-14,,Iheartalienfeet,HAF
@@ -265,9 +264,9 @@ date,player,companyName,companyCode
 2026-11-23,,"Hudson Bay Company",HBC
 2026-10-09,Nholi,"Big Ship Empire",HCB
 2026-10-09,Roche,"Martian Medical",HEAL
-2026-10-09,,"Heavenly Chicken Corporation",HECC
 2026-10-09,Hakey,Hellios,HEL
 2026-11-29,HaexFlex,"Haex Flexible Solutions",HFS
+2026-12-20,,HitchHikers,HGTU
 2026-10-09,,HouseHippo,HH3B
 2026-12-14,,"Hanma Heavy Metallurgy",HHM
 2026-11-01,,"High Frequency Metallurgy",HIGH
@@ -283,7 +282,6 @@ date,player,companyName,companyCode
 2026-10-09,Saikyo,"Hiruma Werke",HSW
 2026-10-09,SurvivorBob,"HT Consolidated",HT
 2026-12-14,,"Orion Enterprises",HUNT
-2026-10-09,Voynokov,"Hyperion Heavy Industries",HVE
 2026-11-15,Dannsu,"HWI Machining",HWI
 2026-10-09,Anpache,Hexaco,HXC
 2026-10-09,Szet,Hexacorp,HXR
@@ -348,16 +346,13 @@ date,player,companyName,companyCode
 2026-10-09,Xhell,"Loridus Corp",LDCP
 2026-10-09,LiliDragon,"Lunar Eclipse",LE
 2026-10-09,AriesNation,"Lunar Forge",LF
-2026-12-14,,LEGDN,LGD
+2026-12-14,GoldNiks,LEGDN,LGD
 2026-12-14,Skitzman,Logix,LGX
 2026-10-18,dracosa,LAIMOS,LIM
-2026-12-06,,LillyVik,LIV
-2026-12-06,,"Lakeshore Industries",LKSH
+2026-12-06,bavikske2023,LillyVik,LIV
 2026-10-09,lampr,"lamp corp",LMPR
 2026-10-09,,阿尔法瑞斯,LORD
 2026-11-01,,Liquidrox,LQD
-2026-10-09,,"Sam And Lucas Inc",LS2
-2026-12-14,,"Lluis Campuzano",LSCA
 2026-10-09,Aromis,"Luperia Industries",LUID
 2026-10-09,APOTNIK,"Let Us Linger",LUL
 2026-10-09,PinguNootNoot,Luminos,LUM
@@ -392,6 +387,7 @@ date,player,companyName,companyCode
 2026-10-09,HUMAN1,МагКорпСтрой,MKS
 2026-11-23,,MILLIONS,MLS
 2026-10-18,,"Marineris Mining Group",MMG
+2026-12-20,,"MortarMan Metallurgy",MMM
 2026-12-06,RedBeanMonaka,"Monaka Industries",MNKI
 2026-10-09,herpapermoon,"Papership Microtronics",MOON
 2026-10-09,WeltKriegDrei,"Mors Manufacturing",MORS
@@ -403,6 +399,7 @@ date,player,companyName,companyCode
 2026-10-09,Higrs,"METAL BAKERY",MTBK
 2026-10-09,Zipp92,Metalltec,MTC
 2026-12-06,,MetalX,MTL3
+2026-12-20,,明泰铝业有限公司,MTLY
 2026-12-06,,Meta-Mhyr,MTM
 2026-10-09,TheSpaceCoder,"Metallican Consortium",MTO
 2026-11-15,,"Mudder Corp",MUDD
@@ -454,7 +451,7 @@ date,player,companyName,companyCode
 2026-12-14,,Orbitus,ORBT
 2026-10-09,,"Ore INC",ORB
 2026-10-11,LOTARL,"Ore Dynamics",ORDY
-2026-12-14,,"Orion Resource Group",ORG
+2026-12-14,Sigurgh,"Orion Resource Group",ORG
 2026-10-18,Wendigo04,"Orion Industries",ORN
 2026-10-09,nomadhunter,Oortio,ORT
 2026-11-29,skoobydo,"Oceanic Smelting",OSCO
@@ -466,7 +463,6 @@ date,player,companyName,companyCode
 2026-10-18,,Prodagtchen,PDGN
 2026-10-09,bumm3rr,"Poorly Designed Products",PDP
 2026-10-09,TristianFenix,"Phoenix Forge",PF
-2026-10-09,Rocket_Hunter,"PHILLIPOS Inc",PHLP
 2026-10-09,ElasticFox,"Phoenicia Ventures",PHOE
 2026-10-09,RichardP,"Societatem Aedificans",PHSC
 2026-11-29,,"Phezzan Interstellar Holdings",PIH
@@ -475,7 +471,6 @@ date,player,companyName,companyCode
 2026-10-09,,Pumps-n-More,PNM
 2026-11-23,PrettyOK,"A Pretty OK Company",POK
 2026-10-09,notpomu,"Pomu's Chinese Sweatshop",POMU
-2026-10-25,,starshrek,POPN
 2026-10-09,Sataric,"Primrose and Oakley Export",POX
 2026-10-09,Cavren,PROSPECTORS,PPR
 2026-10-09,Procur,Procur,PR0
@@ -497,10 +492,12 @@ date,player,companyName,companyCode
 2026-10-09,Ravve,Rampany,RAMP
 2026-12-14,,Redan,RDN
 2026-10-09,Bradbury,"Ravdog Resources",RDR
+2026-12-20,,"RedSpace Corporation",RDSP
 2026-10-09,Unknown_761,"Red Veresk",REDV
 2026-10-09,radavinna,"Radavinna Exploratory Ventures",REVX
 2026-10-09,AntiSyntax,"Rez Enterprises",REZ
 2026-12-06,,RFSIndustry,RFS
+2026-12-20,,RIFTX,RFTX
 2026-10-11,Galman_Gamilon,Rokku_Fireworks,RFW
 2026-12-06,McRib,"McRib Corp",RIB
 2026-10-09,MemoryAlpha,"Resistance Is Futile",RIF
@@ -515,6 +512,7 @@ date,player,companyName,companyCode
 2026-10-09,RomEvg,"Rossak Metalworks",ROX
 2026-10-09,SilentReaper,"The Reaper Initiative",RPI
 2026-12-14,,RatPack,RPK
+2026-12-20,,"RPX Co",RPX
 2026-10-09,RNGzero,"RoadRunner Beep Beep LLC",RRBB
 2026-11-01,,"RSI Tech Corp",RSI
 2026-10-09,Artgal,"Ravenscraig Metalworks",RSMW
@@ -573,16 +571,17 @@ date,player,companyName,companyCode
 2026-10-09,bainbridget68,"Starsky Tongai Collecive",STC
 2026-10-09,YooSuk,STELLIS,STEL
 2026-10-09,OptimusFarmer,"Stonefist Extraction Inc",STEX
-2026-10-09,,"Step indastrial",STIN
 2026-10-09,startube,"Star_Tube Ind",STI
+2026-12-20,,"Steelcity Lentia",STLE
 2026-10-09,DvorakDwarf,"Standard Aluminium",STL
 2026-10-09,Argout,Solace,STMA
 2026-12-06,Enriet,"Standard Metals",STMT
-2026-12-14,Trucido,"Styx Corp",STXC
 2026-10-09,,"Sudo Corp",SUDO
+2026-12-20,,"SUERER GMBH",SURR
 2026-10-09,Hiver,"Hive Swarm",SWRM
 2026-10-09,NicolaRPG,"Sweety Tooth",SWTT
 2026-11-23,Sylbasaur,Sylbasaur,SYL
+2026-12-20,adviser,"Technical Alliance",TAL
 2026-10-09,,TBInc,TBI
 2026-11-29,,"TheBuildingMustGrow inc",TBMG
 2026-10-09,62,Tch-inc,TCH
@@ -613,6 +612,7 @@ date,player,companyName,companyCode
 2026-11-01,TurkMovement,TurkCorp,TRK
 2026-10-09,tarrant33,"Tarrant Inc",TRT
 2026-10-09,TRUEnterprises,"TRU Enterprises",TRU
+2026-12-20,Inas,Tryce,TRY
 2026-10-09,,"Trans-Solar Works",TSW
 2026-10-09,capi3101,"Turdmaker Industries",TURD
 2026-10-09,girl_twink,GirlTwinkCo,TWNK
@@ -624,7 +624,6 @@ date,player,companyName,companyCode
 2026-10-09,,Useless,USE
 2026-10-09,Leibowitz,"Big Guy Logistics",UUUU
 2026-10-09,vac0,"Vacuum Corporation",VACC
-2026-10-09,VasquezCorporate,"Vasquez Corporation",VAS
 2026-10-09,Valensexuro,"Valens Industrial",VA
 2026-11-29,Amarantin,"Valint and Balk Industries",VBI
 2026-10-09,Dtp33,"Void Capital",VCAP
@@ -638,7 +637,6 @@ date,player,companyName,companyCode
 2026-10-09,VenomOPS,"Venom Operations",VNMO
 2026-10-18,,"VNO Metal",VNO
 2026-10-18,,"Volkov Group",VOLK
-2026-10-09,,VoraInc,VORA
 2026-10-09,,Vperyod,VPR
 2026-12-06,,"Vroum Company",VRC
 2026-10-09,Lairi,Virrel,VRRL
@@ -659,6 +657,7 @@ date,player,companyName,companyCode
 2026-10-09,WSLHUN,WSLHUNGARY,WSHU
 2026-10-09,Galadene,Galadene,WSW
 2026-12-14,,"Wolf Industries",WUF
+2026-12-20,,ARXON,WWP
 2026-10-18,WZS,"Warp Zenith Starworks",WZS
 2026-10-09,Rwinner16,"Willow Enterprises",W
 2026-10-09,XenoLabs,XenoAero,XENO
@@ -686,4 +685,3 @@ date,player,companyName,companyCode
 2026-11-23,NullTrace,"Zotel Industries",ZTLI
 2026-10-09,Zatanin,ZatanBuilds,ZTN
 2026-10-11,,Momole,ZXI
-2026-12-06,,"Zzala Industries",ZZLA

@@ -1,4 +1,5 @@
 date,player,companyName,companyCode
+2026-12-20,ZHER-1036,ZHERT,106H
 2026-10-09,AtomicScience,"Atomic Enterprise",ACE
 2026-10-09,Friend_Computer,"Alpha Complex",ACOM
 2026-10-09,GeneralZ,Ascensus,ACS
@@ -12,6 +13,7 @@ date,player,companyName,companyCode
 2026-10-09,SLKLS,"Bergbaugesellschaft Alpha",BBGA
 2026-10-09,KLS,"Bergbaugesellschaft Beta",BBGB
 2026-10-09,,"BEU Circa",BEU2
+2026-12-20,Jaffa,Weyland,BL7
 2026-10-09,Stonke,BlastingInc,BLST
 2026-10-09,BlueManul,"Kitten Space Invaders",BM
 2026-10-09,DarthAraknus,"The Boys",BOYS
@@ -43,8 +45,6 @@ date,player,companyName,companyCode
 2026-10-09,Exobros,"Exo Industries",EXO1
 2026-10-09,TimberNZ,"Ebenezer Group",EZER
 2026-10-09,Accipiter2,"Flora and Flora",FAFS
-2026-10-09,sharpclarke,"FML Properties LLC",FMLP
-2026-10-09,wmlhwl,żabka,FROG
 2026-10-09,pawscieniu,"Fungal Solutions Inc",FSI
 2026-10-09,-butterfly-,FeedTheUniverse,FTU
 2026-10-09,pfeifenson,FoxUnityTwo,FU2
@@ -103,7 +103,6 @@ date,player,companyName,companyCode
 2026-10-09,SquishyScot,"Squishy Materials",ORE
 2026-10-09,Orbis,Orbis,ORS
 2026-10-09,nomadhunter,Oortio,ORT
-2026-10-09,Ollo_Franconia,OlloSchwarzbauExperten,OSE
 2026-10-09,Oteador,"Oteador Productions",OTP
 2026-10-09,TheNegotiator,"Professional Accounting",PACS
 2026-12-06,Neboer,PandoraDynamic,PDY
