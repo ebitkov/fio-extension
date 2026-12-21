@@ -20,7 +20,13 @@ types (rocky/gaseous), gravity, temperature, and pressure conditions.
 
 https://raw.githubusercontent.com/ebitkov/fio-extension/refs/heads/main/csv/planets/index.csv
 
-An index of all planets, including their natural ID, name and distance to the different CX.
+An index of all planets, including their natural ID, region, name and distance to the different CX.
+
+- `region` is the lowercase slug of the planet's region (`antares`, `arclight`, `benten`, `hortus`, `hubur`, `moria`),
+  or empty when the planet has none. A planet belongs to the region of its nearest CX by FTL jumps, if that CX is at most
+  5 jumps away. Ties go to the CX of the faction that issues the planet's currency; if both CXs share it, to the CX
+  closer in straight-line distance.
+- `jumpsTo<CX>` is the number of FTL jumps to that CX's system, or `-1` when it can't be reached (a Void Pocket).
 
 #### Regional
 
