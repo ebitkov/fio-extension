@@ -17,9 +17,9 @@ date,player,companyName,companyCode
 2026-10-09,Stonke,BlastingInc,BLST
 2026-10-09,BlueManul,"Kitten Space Invaders",BM
 2026-10-09,DarthAraknus,"The Boys",BOYS
-2026-11-08,Bilfred,BillTek,BTEK
 2026-10-09,8utch3r,ButcheRich,BTR
 2026-10-09,BTsfui,BTsfui,BTSF
+2026-12-27,Bilfred,BillTek,BT
 2026-10-09,Snowfzy,"Blizzard Aerospace Fuel",BZAF
 2026-10-09,c4rbon14,"C4rbon Holdings",C4B
 2026-10-09,xflqr_,"Carbon enterprise",CAR
@@ -62,7 +62,6 @@ date,player,companyName,companyCode
 2026-10-09,Kremsoda,"ExoMet Technologies",EXOM
 2026-11-23,Mortality,"Feck Industries",FCK
 2026-10-09,fishmodem,"fishnet fabrication",FISH
-2026-10-09,sharpclarke,"FML Properties LLC",FMLP
 2026-10-09,akjyd,丰斯科技集团,FONS
 2026-10-09,Willger,Food'R'Us,FRS
 2026-10-09,marciniakantek,"Ferrum Viride",FRV
@@ -155,6 +154,7 @@ date,player,companyName,companyCode
 2026-10-09,ml22,哈吉米集团,QDL
 2026-10-09,Absolutno,Quark,QRK
 2026-10-09,prosperous0822,QWERTY001,QWER
+2026-12-27,rdchem,RDChem,RDC
 2026-10-09,Rek,"Resource Extraction Services",RES
 2026-10-09,Ruyagormeyenadam,Ruyagormeyenadam,RGA
 2026-10-09,MemoryAlpha,"Resistance Is Futile",RIF

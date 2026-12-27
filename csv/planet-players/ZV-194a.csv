@@ -1,6 +1,7 @@
 date,player,companyName,companyCode
 2026-10-09,Bobzor,"Indentured Servant",1NS
 2026-10-09,zillatron,"TwentySeven Bit Industries",27BI
+2026-12-27,langison,Lanton,4LT
 2026-10-09,MerchSkele,GLINT88,9BRV
 2026-10-09,TheLetterG,Aluminite,A1U
 2026-10-09,DavikCo,"Triple A Goods",AAA
@@ -140,6 +141,7 @@ date,player,companyName,companyCode
 2026-10-09,Ravick,Prodigus,PROG
 2026-10-09,Cinnoki,ProgyCore,PRYC
 2026-10-09,Baskingner,"Pskov Inc",PSK
+2026-12-27,halcyon_dot_exe,Purplecritters,PURP
 2026-12-14,anbl,QitiCorp,QITI
 2026-10-09,Rajkhit,"Rahej Incorporated",RAH
 2026-10-18,Galman_Gamilon,Rokku_Fireworks,RFW
@@ -163,7 +165,6 @@ date,player,companyName,companyCode
 2026-10-25,Shimada,Shimada,SMDA
 2026-10-09,Callisto,"Santonian Industrial",SNTI
 2026-10-09,Tanda,"Silent Running",SN
-2026-10-09,KaiserZero,"Space X",SPCX
 2026-11-08,Magnetized,"Speedy Habitats Inc",SPDY
 2026-10-09,bainbridget68,"Starsky Tongai Collecive",STC
 2026-10-09,sztypettto,"Stargazers Initiative",STGI

@@ -60,7 +60,6 @@ date,player,companyName,companyCode
 2026-12-14,Afan,"Ferrous Dynamics",FRDY
 2026-12-14,Louis_Atreides,Fremen,FRE
 2026-10-09,Taylsa,"Firana Space Corporation",FSC
-2026-10-09,Lou_Valentine,"Arcadia Corp",FUCK
 2026-10-09,YanHua,"Fireworks Industry",FWID
 2026-10-09,Vespilo,"Fox Construction LLC",FXC
 2026-10-09,frozenice,"Frozen Trade Group",FZN
@@ -75,6 +74,7 @@ date,player,companyName,companyCode
 2026-10-09,Thohorn,"Grunn Resources",GRS
 2026-10-09,guro.,Liang,GURO
 2026-11-15,Wolfnom,"Guará Wolf Corporation",GWC
+2026-12-27,JeromeCone,"Hammerfall Industries",HFI
 2026-10-09,Hibonite,"Hibonite Corp",HIBO
 2026-10-09,Sintheras,"Hyperion Industries",HI
 2026-10-09,MrGoAt,边缘寰亚集团,HKSD
@@ -90,6 +90,7 @@ date,player,companyName,companyCode
 2026-10-09,CoronaX,大鸟转转矿业公司,JJZZ
 2026-10-09,MLION,"Valhalla's Table",JJ
 2026-12-20,Konniver,"Jupiter Mining Corporation",JMC
+2026-12-27,EchoHuang,JumpStreeT,JST
 2026-10-09,Kahdarin,KAHDARIN,KAH
 2026-10-09,Kamelhamelha,Kamelo,KAM
 2026-10-18,Opwoa,Krugg,KGG
@@ -103,7 +104,6 @@ date,player,companyName,companyCode
 2026-10-09,--SCHAITR--,"Lumerz LLP",LUME
 2026-10-09,luqw,LuqWi,LUQ
 2026-10-09,GoyHunter,ILM4M,M4M
-2026-10-09,Filoulecos,Materix,MAIX
 2026-10-09,LoggoL,Alotta,MANY
 2026-10-09,Kovsky,MAXXi,MAXI
 2026-10-09,MayaShark,MayaCorp,MAYA
@@ -143,8 +143,7 @@ date,player,companyName,companyCode
 2026-12-14,cnu,CNUSK,Q13
 2026-10-09,ml22,哈吉米集团,QDL
 2026-10-09,Absolutno,Quark,QRK
-2026-12-20,,"Quality Goods",QUAG
-2026-12-14,Borkos,QWERTY69,QWE6
+2026-12-20,Chickenmanking,"Quality Goods",QUAG
 2026-11-29,RestOwner,RestAurantCn,RACN
 2026-10-11,RANDom1,"RAND Corporation",RAND
 2026-12-14,FluffyMomo,"Reaction Corp",REAC
@@ -152,7 +151,7 @@ date,player,companyName,companyCode
 2026-10-09,Relm,AgriRelm,RELM
 2026-10-09,RGB.WOODEN.FISH,RGBFISH,RGB
 2026-10-09,SamuraiThunderduck,"Rothana Heavy Engineering",RHE
-2026-10-25,fosknat,WREZP,RHI
+2026-12-27,fosknat,百业筑星河,RHI
 2026-10-09,Rinoic,"Rinoic Industries",RINI
 2026-10-09,royalkadet,royalkadet,RKD
 2026-10-09,Vention,"Rankin Operations Group",ROG
@@ -165,8 +164,6 @@ date,player,companyName,companyCode
 2026-10-09,Syrim,"StarForge Materials",SFM
 2026-11-08,Shrewdsun1,ShrewdFarms,SFRM
 2026-10-09,deepspace-,"space global",SGB
-2026-10-09,void_shelby,"shelby company limited",SHB
-2026-11-01,DeposeE,Franco,SIRE
 2026-10-09,Souki,"Souki Inc",SKC
 2026-11-01,Kacrolos,"Space Metal Company",SMCK
 2026-10-09,HanCholo,BurningPlants,SMOK
@@ -179,7 +176,7 @@ date,player,companyName,companyCode
 2026-10-09,vxsote,"Starry Metals",STY
 2026-10-09,USB,神州-基金,SZJJ
 2026-10-09,TAb2444,TABco,TAB
-2026-12-20,,TheAtlas,TATL
+2026-12-20,Momowith3.4remaining,TheAtlas,TATL
 2026-10-09,rpf1,"The Commy Chem Co",TCCC
 2026-10-09,lostpheonix,"Carbon Maniac",TCM
 2026-10-09,Toothcrush,"Tooth Inc",THIN
@@ -205,6 +202,6 @@ date,player,companyName,companyCode
 2026-10-09,YukiAlado,YukiCorp,YKC
 2026-12-06,YuLun,"YuLun Group",YLG
 2026-10-09,Yohimbe,"YoMin Corporation",YMC
-2026-12-20,,"Znk Ltda",ZNK
+2026-12-20,zenkai,"Znk Ltda",ZNK
 2026-10-09,snwyman88,Zepido,ZPD
 2026-10-09,Cathaersi,"The Zayyya Guild",ZYYA

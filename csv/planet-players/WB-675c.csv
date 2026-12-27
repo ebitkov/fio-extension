@@ -9,6 +9,7 @@ date,player,companyName,companyCode
 2026-10-09,Elnor,"Aqua Lumina Company",AQLC
 2026-10-09,23333,ArknightsEndfield,ARKS
 2026-10-09,Erisea,"Ashkandia Ltd",ASHK
+2026-12-27,avorion,avorion,AVOR
 2026-10-09,us-west-2,Azure,AZUR
 2026-10-09,BloodDweller,RedDeep,BDRD
 2026-10-09,,BloodBrothers,BLDB
@@ -54,7 +55,6 @@ date,player,companyName,companyCode
 2026-10-09,Xk37,"Kodiak Industries",KI
 2026-10-09,JakeKnight,"Knight Heavy Industries",KN
 2026-10-09,sirdorius,"Karl Holdings",KRLH
-2026-10-09,CryingOverProsForNoReason,KEERIN's,KRN
 2026-10-09,HanAti,"Lego Inc",LEGO
 2026-10-09,banuka,"Lotus Holdings",LKH
 2026-10-09,lotol,"lotol Agency",LTA
@@ -77,6 +77,7 @@ date,player,companyName,companyCode
 2026-10-09,Simaios,"Omg Crazy Kitties",OCK
 2026-10-09,stefan316,AHOHG,OHG
 2026-10-09,SquishyScot,"Squishy Materials",ORE
+2026-12-27,,OriginiumResercherUnion,ORRU
 2026-10-09,Etched,"Precision Elements Construct",PEC
 2026-10-09,PenguinCorp,"Penguin Corp",PENG
 2026-10-09,Cyrup,"Pongon Pyrolysis Corp",PON
@@ -91,6 +92,7 @@ date,player,companyName,companyCode
 2026-10-09,Shrewdsun1,ShrewdFarms,SFRM
 2026-10-09,MapReduce,"Soletta Engineering",SLE
 2026-10-09,Survivalist_Redo,Survatis,SRV
+2026-12-27,weskull.tg,"Shinsei Kagaku",SSKG
 2026-10-09,STMachine,"ST Machinery Corporation",STMC
 2026-10-09,Stokovich,"Stock Trading Inc",STOK
 2026-10-09,LapsedNortonSubscription,"Malarkey Unlimited",STOP
@@ -115,5 +117,6 @@ date,player,companyName,companyCode
 2026-10-09,Yohimbe,"YoMin Corporation",YMC
 2026-10-09,Vicicye,屿汐智能制造,YXP
 2026-10-09,Zandraak,"Zandraak Inc",ZAN
+2026-12-27,ctb625,中承营养集团,ZFCO
 2026-10-09,ZenWhisper,"Zen Interstellar Propellant",ZIPP
 2026-10-09,daxigua,daxigua,ZLG
